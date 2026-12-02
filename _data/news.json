@@ -1,6 +1,158 @@
 {
-  "updated": "2026-12-01T02:38:33.718021+00:00",
+  "updated": "2026-12-02T03:05:01.699994+00:00",
   "items": [
+    {
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "published": "2026-12-02T01:19:00+00:00",
+      "source": "NVIDIA",
+      "source_id": "nvidia",
+      "category": "ai"
+    },
+    {
+      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "published": "2026-12-01T23:59:01+00:00",
+      "source": "Simon Willison",
+      "source_id": "simon-willison",
+      "category": "ai"
+    },
+    {
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+      "published": "2026-12-01T23:13:57+00:00",
+      "source": "NVIDIA",
+      "source_id": "nvidia",
+      "category": "ai"
+    },
+    {
+      "title": "datasette 1.0a46",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "published": "2026-12-01T23:08:10+00:00",
+      "source": "Simon Willison",
+      "source_id": "simon-willison",
+      "category": "ai"
+    },
+    {
+      "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
+      "url": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
+      "published": "2026-12-01T22:51:08+00:00",
+      "source": "Ars Technica",
+      "source_id": "ars-technica",
+      "category": "tech-architecture"
+    },
+    {
+      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+      "published": "2026-12-01T22:23:50+00:00",
+      "source": "NVIDIA",
+      "source_id": "nvidia",
+      "category": "ai"
+    },
+    {
+      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+      "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+      "published": "2026-12-01T21:59:05+00:00",
+      "source": "BleepingComputer",
+      "source_id": "bleepingcomputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "ty 1.0",
+      "url": "https://simonwillison.net/2026/Dec/1/ty/",
+      "published": "2026-12-01T21:53:09+00:00",
+      "source": "Simon Willison",
+      "source_id": "simon-willison",
+      "category": "ai"
+    },
+    {
+      "title": "Canada Spots AI Threats to Government Networks",
+      "url": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
+      "published": "2026-12-01T21:33:10+00:00",
+      "source": "Dark Reading",
+      "source_id": "dark-reading",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "German company sets its sights on super heavy rocket after historic launch",
+      "url": "https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/",
+      "published": "2026-12-01T21:21:33+00:00",
+      "source": "Ars Technica",
+      "source_id": "ars-technica",
+      "category": "tech-architecture"
+    },
+    {
+      "title": "Xerox printers’ QR codes send UK users to Chinese porn",
+      "url": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
+      "published": "2026-12-01T21:10:04+00:00",
+      "source": "Ars Technica",
+      "source_id": "ars-technica",
+      "category": "tech-architecture"
+    },
+    {
+      "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+      "url": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+      "published": "2026-12-01T21:09:18+00:00",
+      "source": "Dark Reading",
+      "source_id": "dark-reading",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+      "published": "2026-12-01T20:35:25+00:00",
+      "source": "BleepingComputer",
+      "source_id": "bleepingcomputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "UK probes suspected AI-powered cyberattack on pensions department",
+      "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+      "published": "2026-12-01T19:59:41+00:00",
+      "source": "BleepingComputer",
+      "source_id": "bleepingcomputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Answering your questions about Anthropic's lattice cryptography results",
+      "url": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
+      "published": "2026-12-01T18:30:00+00:00",
+      "source": "Trail of Bits",
+      "source_id": "trail-of-bits",
+      "category": "offensive-security"
+    },
+    {
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "published": "2026-12-01T15:56:55+00:00",
+      "source": "Hugging Face",
+      "source_id": "hugging-face",
+      "category": "ai"
+    },
+    {
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "published": "2026-12-01T15:50:26+00:00",
+      "source": "Hugging Face",
+      "source_id": "hugging-face",
+      "category": "ai"
+    },
+    {
+      "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
+      "url": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
+      "published": "2026-12-01T15:42:30+00:00",
+      "source": "Dark Reading",
+      "source_id": "dark-reading",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "A Three-Point Plan for AI Regulation",
+      "url": "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html",
+      "published": "2026-12-01T12:02:04+00:00",
+      "source": "Schneier on Security",
+      "source_id": "schneier",
+      "category": "cybersecurity"
+    },
     {
       "title": "Post-quantum cryptography is still safe",
       "url": "https://blog.cloudflare.com/pq-is-still-safe/",
@@ -10,92 +162,12 @@
       "category": "tech-architecture"
     },
     {
-      "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
-      "url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
-      "published": "2026-11-30T23:29:26+00:00",
-      "source": "Ars Technica",
-      "source_id": "ars-technica",
-      "category": "tech-architecture"
-    },
-    {
-      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
-      "published": "2026-11-30T23:16:29+00:00",
-      "source": "BleepingComputer",
-      "source_id": "bleepingcomputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-      "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-      "published": "2026-11-30T22:19:21+00:00",
-      "source": "Ars Technica",
-      "source_id": "ars-technica",
-      "category": "tech-architecture"
-    },
-    {
       "title": "State of Open Source on Hugging Face: Fall 2026",
       "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
       "published": "2026-11-30T22:15:02+00:00",
       "source": "Hugging Face",
       "source_id": "hugging-face",
       "category": "ai"
-    },
-    {
-      "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
-      "url": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
-      "published": "2026-11-30T22:09:52+00:00",
-      "source": "Dark Reading",
-      "source_id": "dark-reading",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "China’s new export rules may block US access to robotics hardware",
-      "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-      "published": "2026-11-30T22:07:30+00:00",
-      "source": "Ars Technica",
-      "source_id": "ars-technica",
-      "category": "tech-architecture"
-    },
-    {
-      "title": "Turnitin confirms student data exposed in education platform breach",
-      "url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
-      "published": "2026-11-30T21:26:26+00:00",
-      "source": "BleepingComputer",
-      "source_id": "bleepingcomputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "The CISO's Evolving Role: From Risk to Resilience",
-      "url": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
-      "published": "2026-11-30T20:48:18+00:00",
-      "source": "Dark Reading",
-      "source_id": "dark-reading",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
-      "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-      "published": "2026-11-30T20:18:59+00:00",
-      "source": "BleepingComputer",
-      "source_id": "bleepingcomputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Week Progress",
-      "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
-      "published": "2026-11-30T19:57:27+00:00",
-      "source": "Simon Willison",
-      "source_id": "simon-willison",
-      "category": "ai"
-    },
-    {
-      "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
-      "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
-      "published": "2026-11-30T19:36:32+00:00",
-      "source": "Dark Reading",
-      "source_id": "dark-reading",
-      "category": "cybersecurity"
     },
     {
       "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
@@ -122,28 +194,12 @@
       "category": "ai"
     },
     {
-      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-      "url": "https://huggingface.co/blog/allenai/olmicro",
-      "published": "2026-11-30T16:17:39+00:00",
-      "source": "Hugging Face",
-      "source_id": "hugging-face",
-      "category": "ai"
-    },
-    {
       "title": "The bug bounty website that tried to hack me",
       "url": "https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me",
       "published": "2026-11-30T15:41:06+00:00",
       "source": "PortSwigger Research",
       "source_id": "portswigger",
       "category": "offensive-security"
-    },
-    {
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "published": "2026-11-30T15:10:01+00:00",
-      "source": "Hugging Face",
-      "source_id": "hugging-face",
-      "category": "ai"
     },
     {
       "title": "Reclaiming AI for the Public Good",
@@ -162,44 +218,12 @@
       "category": "cybersecurity"
     },
     {
-      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-      "published": "2026-11-29T23:58:09+00:00",
-      "source": "Simon Willison",
-      "source_id": "simon-willison",
-      "category": "ai"
-    },
-    {
-      "title": "sqlite-utils 4.2.2",
-      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
-      "published": "2026-11-29T22:28:22+00:00",
-      "source": "Simon Willison",
-      "source_id": "simon-willison",
-      "category": "ai"
-    },
-    {
       "title": "A Complete Guide to the Global Crackdown on Meta Smart Glasses",
       "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
       "published": "2026-11-29T11:00:00+00:00",
       "source": "WIRED Security",
       "source_id": "wired",
       "category": "cybersecurity"
-    },
-    {
-      "title": "Recent Outages Have Economic Causes",
-      "url": "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
-      "published": "2026-11-27T12:02:23+00:00",
-      "source": "Schneier on Security",
-      "source_id": "schneier",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Come for the Games, Stay for the Community With GeForce NOW",
-      "url": "https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/",
-      "published": "2026-11-26T14:00:22+00:00",
-      "source": "NVIDIA",
-      "source_id": "nvidia",
-      "category": "ai"
     },
     {
       "title": "Beyond Branch Protection: Understanding GitHub Attack Paths",
@@ -218,28 +242,12 @@
       "category": "tech-architecture"
     },
     {
-      "title": "Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season",
-      "url": "https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/",
-      "published": "2026-11-23T17:00:08+00:00",
-      "source": "NVIDIA",
-      "source_id": "nvidia",
-      "category": "ai"
-    },
-    {
       "title": "Probing DNS at Cloudflare",
       "url": "https://blog.cloudflare.com/probing-dns-at-cloudflare/",
       "published": "2026-11-23T14:00:00+00:00",
       "source": "Cloudflare",
       "source_id": "cloudflare",
       "category": "tech-architecture"
-    },
-    {
-      "title": "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs",
-      "url": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/",
-      "published": "2026-11-19T20:00:15+00:00",
-      "source": "NVIDIA",
-      "source_id": "nvidia",
-      "category": "ai"
     },
     {
       "title": "The FBI ARTEX Advisory and the Paths to Your Critical Systems",
@@ -280,14 +288,6 @@
       "source": "Microsoft Research",
       "source_id": "microsoft-research",
       "category": "ai"
-    },
-    {
-      "title": "Blind trust: stealing credentials through CSP",
-      "url": "https://portswigger.net/research/blind-trust-stealing-credentials-through-csp",
-      "published": "2026-11-11T14:26:01+00:00",
-      "source": "PortSwigger Research",
-      "source_id": "portswigger",
-      "category": "offensive-security"
     }
   ],
   "sources": [
@@ -295,79 +295,79 @@
       "id": "ars-technica",
       "name": "Ars Technica",
       "status": "ok",
-      "last_success": "2026-12-01T02:38:33.718021+00:00"
+      "last_success": "2026-12-02T03:05:01.699994+00:00"
     },
     {
       "id": "bleepingcomputer",
       "name": "BleepingComputer",
       "status": "ok",
-      "last_success": "2026-12-01T02:38:33.718021+00:00"
+      "last_success": "2026-12-02T03:05:01.699994+00:00"
     },
     {
       "id": "cloudflare",
       "name": "Cloudflare",
       "status": "ok",
-      "last_success": "2026-12-01T02:38:33.718021+00:00"
+      "last_success": "2026-12-02T03:05:01.699994+00:00"
     },
     {
       "id": "dark-reading",
       "name": "Dark Reading",
       "status": "ok",
-      "last_success": "2026-12-01T02:38:33.718021+00:00"
+      "last_success": "2026-12-02T03:05:01.699994+00:00"
     },
     {
       "id": "hugging-face",
       "name": "Hugging Face",
       "status": "ok",
-      "last_success": "2026-12-01T02:38:33.718021+00:00"
+      "last_success": "2026-12-02T03:05:01.699994+00:00"
     },
     {
       "id": "microsoft-research",
       "name": "Microsoft Research",
       "status": "ok",
-      "last_success": "2026-12-01T02:38:33.718021+00:00"
+      "last_success": "2026-12-02T03:05:01.699994+00:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
-      "last_success": "2026-12-01T02:38:33.718021+00:00"
+      "last_success": "2026-12-02T03:05:01.699994+00:00"
     },
     {
       "id": "portswigger",
       "name": "PortSwigger Research",
       "status": "ok",
-      "last_success": "2026-12-01T02:38:33.718021+00:00"
+      "last_success": "2026-12-02T03:05:01.699994+00:00"
     },
     {
       "id": "schneier",
       "name": "Schneier on Security",
       "status": "ok",
-      "last_success": "2026-12-01T02:38:33.718021+00:00"
+      "last_success": "2026-12-02T03:05:01.699994+00:00"
     },
     {
       "id": "simon-willison",
       "name": "Simon Willison",
       "status": "ok",
-      "last_success": "2026-12-01T02:38:33.718021+00:00"
+      "last_success": "2026-12-02T03:05:01.699994+00:00"
     },
     {
       "id": "specterops",
       "name": "SpecterOps",
       "status": "ok",
-      "last_success": "2026-12-01T02:38:33.718021+00:00"
+      "last_success": "2026-12-02T03:05:01.699994+00:00"
     },
     {
       "id": "trail-of-bits",
       "name": "Trail of Bits",
       "status": "ok",
-      "last_success": "2026-12-01T02:38:33.718021+00:00"
+      "last_success": "2026-12-02T03:05:01.699994+00:00"
     },
     {
       "id": "wired",
       "name": "WIRED Security",
       "status": "ok",
-      "last_success": "2026-12-01T02:38:33.718021+00:00"
+      "last_success": "2026-12-02T03:05:01.699994+00:00"
     }
   ]
 }
