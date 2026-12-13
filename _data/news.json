@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-13T04:41:01.885685+00:00",
+  "updated": "2026-12-13T21:57:17.885218+00:00",
   "items": [
+    {
+      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+      "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+      "published": "2026-12-13T15:26:13+00:00",
+      "source": "BleepingComputer",
+      "source_id": "bleepingcomputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+      "published": "2026-12-13T12:05:14+00:00",
+      "source": "Ars Technica",
+      "source_id": "ars-technica",
+      "category": "tech-architecture"
+    },
     {
       "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
       "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
@@ -42,14 +58,6 @@
       "category": "cybersecurity"
     },
     {
-      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-      "published": "2026-12-12T14:10:19+00:00",
-      "source": "BleepingComputer",
-      "source_id": "bleepingcomputer",
-      "category": "cybersecurity"
-    },
-    {
       "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
       "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
       "published": "2026-12-12T13:00:00+00:00",
@@ -80,14 +88,6 @@
       "source": "Simon Willison",
       "source_id": "simon-willison",
       "category": "ai"
-    },
-    {
-      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
-      "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
-      "published": "2026-12-11T22:44:19+00:00",
-      "source": "Ars Technica",
-      "source_id": "ars-technica",
-      "category": "tech-architecture"
     },
     {
       "title": "International Police Take Down Chaos Ransomware, Arrest 4",
@@ -295,79 +295,79 @@
       "id": "ars-technica",
       "name": "Ars Technica",
       "status": "ok",
-      "last_success": "2026-12-13T04:41:01.885685+00:00"
+      "last_success": "2026-12-13T21:57:17.885218+00:00"
     },
     {
       "id": "bleepingcomputer",
       "name": "BleepingComputer",
       "status": "ok",
-      "last_success": "2026-12-13T04:41:01.885685+00:00"
+      "last_success": "2026-12-13T21:57:17.885218+00:00"
     },
     {
       "id": "cloudflare",
       "name": "Cloudflare",
       "status": "ok",
-      "last_success": "2026-12-13T04:41:01.885685+00:00"
+      "last_success": "2026-12-13T21:57:17.885218+00:00"
     },
     {
       "id": "dark-reading",
       "name": "Dark Reading",
       "status": "ok",
-      "last_success": "2026-12-13T04:41:01.885685+00:00"
+      "last_success": "2026-12-13T21:57:17.885218+00:00"
     },
     {
       "id": "hugging-face",
       "name": "Hugging Face",
       "status": "ok",
-      "last_success": "2026-12-13T04:41:01.885685+00:00"
+      "last_success": "2026-12-13T21:57:17.885218+00:00"
     },
     {
       "id": "microsoft-research",
       "name": "Microsoft Research",
       "status": "ok",
-      "last_success": "2026-12-13T04:41:01.885685+00:00"
+      "last_success": "2026-12-13T21:57:17.885218+00:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
-      "last_success": "2026-12-13T04:41:01.885685+00:00"
+      "last_success": "2026-12-13T21:57:17.885218+00:00"
     },
     {
       "id": "portswigger",
       "name": "PortSwigger Research",
       "status": "ok",
-      "last_success": "2026-12-13T04:41:01.885685+00:00"
+      "last_success": "2026-12-13T21:57:17.885218+00:00"
     },
     {
       "id": "schneier",
       "name": "Schneier on Security",
       "status": "ok",
-      "last_success": "2026-12-13T04:41:01.885685+00:00"
+      "last_success": "2026-12-13T21:57:17.885218+00:00"
     },
     {
       "id": "simon-willison",
       "name": "Simon Willison",
       "status": "ok",
-      "last_success": "2026-12-13T04:41:01.885685+00:00"
+      "last_success": "2026-12-13T21:57:17.885218+00:00"
     },
     {
       "id": "specterops",
       "name": "SpecterOps",
       "status": "ok",
-      "last_success": "2026-12-13T04:41:01.885685+00:00"
+      "last_success": "2026-12-13T21:57:17.885218+00:00"
     },
     {
       "id": "trail-of-bits",
       "name": "Trail of Bits",
       "status": "ok",
-      "last_success": "2026-12-13T04:41:01.885685+00:00"
+      "last_success": "2026-12-13T21:57:17.885218+00:00"
     },
     {
       "id": "wired",
       "name": "WIRED Security",
       "status": "ok",
-      "last_success": "2026-12-13T04:41:01.885685+00:00"
+      "last_success": "2026-12-13T21:57:17.885218+00:00"
     }
   ]
 }
