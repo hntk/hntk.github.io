@@ -1,13 +1,77 @@
 {
-  "updated": "2026-12-13T21:57:17.885218+00:00",
+  "updated": "2026-12-14T14:32:20.207420+00:00",
   "items": [
     {
-      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-      "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
-      "published": "2026-12-13T15:26:13+00:00",
+      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+      "published": "2026-12-14T14:04:56+00:00",
       "source": "BleepingComputer",
       "source_id": "bleepingcomputer",
       "category": "cybersecurity"
+    },
+    {
+      "title": "Programmable Flow Protection is now generally available",
+      "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+      "published": "2026-12-14T14:00:00+00:00",
+      "source": "Cloudflare",
+      "source_id": "cloudflare",
+      "category": "tech-architecture"
+    },
+    {
+      "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+      "published": "2026-12-14T12:53:26+00:00",
+      "source": "BleepingComputer",
+      "source_id": "bleepingcomputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "AI Solves J.O. Mauborgone’s 1915 Cipher",
+      "url": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
+      "published": "2026-12-14T12:04:40+00:00",
+      "source": "Schneier on Security",
+      "source_id": "schneier",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+      "published": "2026-12-14T12:00:59+00:00",
+      "source": "Ars Technica",
+      "source_id": "ars-technica",
+      "category": "tech-architecture"
+    },
+    {
+      "title": "Microsoft says December security updates may fail on some PCs",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+      "published": "2026-12-14T11:46:23+00:00",
+      "source": "BleepingComputer",
+      "source_id": "bleepingcomputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Police-Tech Giant Axon Is Testing Surveillance Tools Its Own Ethics Advisers Warned Against",
+      "url": "https://www.wired.com/story/axon-taser-drone-face-recognition-investigation/",
+      "published": "2026-12-14T10:00:00+00:00",
+      "source": "WIRED Security",
+      "source_id": "wired",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "published": "2026-12-13T23:45:15+00:00",
+      "source": "Simon Willison",
+      "source_id": "simon-willison",
+      "category": "ai"
+    },
+    {
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "published": "2026-12-13T22:16:51+00:00",
+      "source": "Simon Willison",
+      "source_id": "simon-willison",
+      "category": "ai"
     },
     {
       "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
@@ -26,36 +90,12 @@
       "category": "ai"
     },
     {
-      "title": "datasette-auth-atproto 0.1",
-      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
-      "published": "2026-12-12T23:35:39+00:00",
-      "source": "Simon Willison",
-      "source_id": "simon-willison",
-      "category": "ai"
-    },
-    {
-      "title": "EVE Online data breach exposes players' real-world identities",
-      "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-      "published": "2026-12-12T17:50:56+00:00",
-      "source": "BleepingComputer",
-      "source_id": "bleepingcomputer",
-      "category": "cybersecurity"
-    },
-    {
       "title": "Pwned as intended: weaponizing documentation at scale",
       "url": "https://portswigger.net/research/pwned-as-intended",
       "published": "2026-12-12T17:00:00+00:00",
       "source": "PortSwigger Research",
       "source_id": "portswigger",
       "category": "offensive-security"
-    },
-    {
-      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-      "published": "2026-12-12T15:16:54+00:00",
-      "source": "BleepingComputer",
-      "source_id": "bleepingcomputer",
-      "category": "cybersecurity"
     },
     {
       "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
@@ -72,22 +112,6 @@
       "source": "Ars Technica",
       "source_id": "ars-technica",
       "category": "tech-architecture"
-    },
-    {
-      "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
-      "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
-      "published": "2026-12-12T11:00:57+00:00",
-      "source": "Ars Technica",
-      "source_id": "ars-technica",
-      "category": "tech-architecture"
-    },
-    {
-      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-      "published": "2026-12-11T23:52:35+00:00",
-      "source": "Simon Willison",
-      "source_id": "simon-willison",
-      "category": "ai"
     },
     {
       "title": "International Police Take Down Chaos Ransomware, Arrest 4",
@@ -186,14 +210,6 @@
       "category": "ai"
     },
     {
-      "title": "What we learned from scaling Git to 40 million repos in 3 months",
-      "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
-      "published": "2026-12-10T14:02:57+00:00",
-      "source": "Cloudflare",
-      "source_id": "cloudflare",
-      "category": "tech-architecture"
-    },
-    {
       "title": "Character.ai Wants to Sell Its Personal Data",
       "url": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
       "published": "2026-12-10T12:03:43+00:00",
@@ -215,22 +231,6 @@
       "published": "2026-12-10T08:00:00+00:00",
       "source": "WIRED Security",
       "source_id": "wired",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "The UK Plans to Arm Police With £120 Million Worth of Weapons",
-      "url": "https://www.wired.com/story/the-uk-plans-to-arm-police-with-120-million-pounds-worth-of-weapons/",
-      "published": "2026-12-09T14:02:25+00:00",
-      "source": "WIRED Security",
-      "source_id": "wired",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
-      "published": "2026-12-09T12:03:32+00:00",
-      "source": "Schneier on Security",
-      "source_id": "schneier",
       "category": "cybersecurity"
     },
     {
@@ -295,79 +295,79 @@
       "id": "ars-technica",
       "name": "Ars Technica",
       "status": "ok",
-      "last_success": "2026-12-13T21:57:17.885218+00:00"
+      "last_success": "2026-12-14T14:32:20.207420+00:00"
     },
     {
       "id": "bleepingcomputer",
       "name": "BleepingComputer",
       "status": "ok",
-      "last_success": "2026-12-13T21:57:17.885218+00:00"
+      "last_success": "2026-12-14T14:32:20.207420+00:00"
     },
     {
       "id": "cloudflare",
       "name": "Cloudflare",
       "status": "ok",
-      "last_success": "2026-12-13T21:57:17.885218+00:00"
+      "last_success": "2026-12-14T14:32:20.207420+00:00"
     },
     {
       "id": "dark-reading",
       "name": "Dark Reading",
       "status": "ok",
-      "last_success": "2026-12-13T21:57:17.885218+00:00"
+      "last_success": "2026-12-14T14:32:20.207420+00:00"
     },
     {
       "id": "hugging-face",
       "name": "Hugging Face",
       "status": "ok",
-      "last_success": "2026-12-13T21:57:17.885218+00:00"
+      "last_success": "2026-12-14T14:32:20.207420+00:00"
     },
     {
       "id": "microsoft-research",
       "name": "Microsoft Research",
       "status": "ok",
-      "last_success": "2026-12-13T21:57:17.885218+00:00"
+      "last_success": "2026-12-14T14:32:20.207420+00:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
-      "last_success": "2026-12-13T21:57:17.885218+00:00"
+      "last_success": "2026-12-14T14:32:20.207420+00:00"
     },
     {
       "id": "portswigger",
       "name": "PortSwigger Research",
       "status": "ok",
-      "last_success": "2026-12-13T21:57:17.885218+00:00"
+      "last_success": "2026-12-14T14:32:20.207420+00:00"
     },
     {
       "id": "schneier",
       "name": "Schneier on Security",
       "status": "ok",
-      "last_success": "2026-12-13T21:57:17.885218+00:00"
+      "last_success": "2026-12-14T14:32:20.207420+00:00"
     },
     {
       "id": "simon-willison",
       "name": "Simon Willison",
       "status": "ok",
-      "last_success": "2026-12-13T21:57:17.885218+00:00"
+      "last_success": "2026-12-14T14:32:20.207420+00:00"
     },
     {
       "id": "specterops",
       "name": "SpecterOps",
       "status": "ok",
-      "last_success": "2026-12-13T21:57:17.885218+00:00"
+      "last_success": "2026-12-14T14:32:20.207420+00:00"
     },
     {
       "id": "trail-of-bits",
       "name": "Trail of Bits",
       "status": "ok",
-      "last_success": "2026-12-13T21:57:17.885218+00:00"
+      "last_success": "2026-12-14T14:32:20.207420+00:00"
     },
     {
       "id": "wired",
       "name": "WIRED Security",
       "status": "ok",
-      "last_success": "2026-12-13T21:57:17.885218+00:00"
+      "last_success": "2026-12-14T14:32:20.207420+00:00"
     }
   ]
 }
