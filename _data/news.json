@@ -1,12 +1,156 @@
 {
-  "updated": "2026-12-14T14:32:20.207420+00:00",
+  "updated": "2026-12-15T14:10:33.282751+00:00",
   "items": [
     {
-      "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-      "published": "2026-12-14T14:04:56+00:00",
+      "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+      "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
+      "published": "2026-12-15T13:30:27+00:00",
+      "source": "Ars Technica",
+      "source_id": "ars-technica",
+      "category": "tech-architecture"
+    },
+    {
+      "title": "AI Recovers Typing from Audio",
+      "url": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
+      "published": "2026-12-15T12:03:49+00:00",
+      "source": "Schneier on Security",
+      "source_id": "schneier",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Woolworths reports $180 million sales loss after cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+      "published": "2026-12-15T11:14:19+00:00",
       "source": "BleepingComputer",
       "source_id": "bleepingcomputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+      "published": "2026-12-15T09:54:27+00:00",
+      "source": "BleepingComputer",
+      "source_id": "bleepingcomputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+      "published": "2026-12-15T08:55:30+00:00",
+      "source": "BleepingComputer",
+      "source_id": "bleepingcomputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "published": "2026-12-14T23:52:55+00:00",
+      "source": "Simon Willison",
+      "source_id": "simon-willison",
+      "category": "ai"
+    },
+    {
+      "title": "Quoting Sarah Drasner",
+      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "published": "2026-12-14T23:01:10+00:00",
+      "source": "Simon Willison",
+      "source_id": "simon-willison",
+      "category": "ai"
+    },
+    {
+      "title": "sqlite-utils 4.4",
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "published": "2026-12-14T22:41:58+00:00",
+      "source": "Simon Willison",
+      "source_id": "simon-willison",
+      "category": "ai"
+    },
+    {
+      "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
+      "published": "2026-12-14T22:32:08+00:00",
+      "source": "Dark Reading",
+      "source_id": "dark-reading",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "published": "2026-12-14T21:49:44+00:00",
+      "source": "Hugging Face",
+      "source_id": "hugging-face",
+      "category": "ai"
+    },
+    {
+      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+      "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+      "published": "2026-12-14T21:38:06+00:00",
+      "source": "Ars Technica",
+      "source_id": "ars-technica",
+      "category": "tech-architecture"
+    },
+    {
+      "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+      "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+      "published": "2026-12-14T21:28:02+00:00",
+      "source": "Ars Technica",
+      "source_id": "ars-technica",
+      "category": "tech-architecture"
+    },
+    {
+      "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
+      "published": "2026-12-14T20:49:59+00:00",
+      "source": "Dark Reading",
+      "source_id": "dark-reading",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "A Child Safety Bill Would Make Using Encryption a Liability for Companies",
+      "url": "https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/",
+      "published": "2026-12-14T17:55:49+00:00",
+      "source": "WIRED Security",
+      "source_id": "wired",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+      "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+      "published": "2026-12-14T17:16:25+00:00",
+      "source": "Cloudflare",
+      "source_id": "cloudflare",
+      "category": "tech-architecture"
+    },
+    {
+      "title": "Upcoming Speaking Engagements",
+      "url": "https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html",
+      "published": "2026-12-14T17:09:37+00:00",
+      "source": "Schneier on Security",
+      "source_id": "schneier",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "published": "2026-12-14T17:01:03+00:00",
+      "source": "Microsoft Research",
+      "source_id": "microsoft-research",
+      "category": "ai"
+    },
+    {
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "published": "2026-12-14T17:00:57+00:00",
+      "source": "NVIDIA",
+      "source_id": "nvidia",
+      "category": "ai"
+    },
+    {
+      "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
+      "published": "2026-12-14T15:33:19+00:00",
+      "source": "Dark Reading",
+      "source_id": "dark-reading",
       "category": "cybersecurity"
     },
     {
@@ -18,35 +162,11 @@
       "category": "tech-architecture"
     },
     {
-      "title": "Microsoft: Windows Server 2016 reaches end of support next month",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
-      "published": "2026-12-14T12:53:26+00:00",
-      "source": "BleepingComputer",
-      "source_id": "bleepingcomputer",
-      "category": "cybersecurity"
-    },
-    {
       "title": "AI Solves J.O. Mauborgone’s 1915 Cipher",
       "url": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
       "published": "2026-12-14T12:04:40+00:00",
       "source": "Schneier on Security",
       "source_id": "schneier",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
-      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
-      "published": "2026-12-14T12:00:59+00:00",
-      "source": "Ars Technica",
-      "source_id": "ars-technica",
-      "category": "tech-architecture"
-    },
-    {
-      "title": "Microsoft says December security updates may fail on some PCs",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
-      "published": "2026-12-14T11:46:23+00:00",
-      "source": "BleepingComputer",
-      "source_id": "bleepingcomputer",
       "category": "cybersecurity"
     },
     {
@@ -56,38 +176,6 @@
       "source": "WIRED Security",
       "source_id": "wired",
       "category": "cybersecurity"
-    },
-    {
-      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
-      "published": "2026-12-13T23:45:15+00:00",
-      "source": "Simon Willison",
-      "source_id": "simon-willison",
-      "category": "ai"
-    },
-    {
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "published": "2026-12-13T22:16:51+00:00",
-      "source": "Simon Willison",
-      "source_id": "simon-willison",
-      "category": "ai"
-    },
-    {
-      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
-      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
-      "published": "2026-12-13T12:05:14+00:00",
-      "source": "Ars Technica",
-      "source_id": "ars-technica",
-      "category": "tech-architecture"
-    },
-    {
-      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
-      "published": "2026-12-12T23:54:53+00:00",
-      "source": "Simon Willison",
-      "source_id": "simon-willison",
-      "category": "ai"
     },
     {
       "title": "Pwned as intended: weaponizing documentation at scale",
@@ -106,60 +194,12 @@
       "category": "cybersecurity"
     },
     {
-      "title": "For sale: Custom space program, ready to launch",
-      "url": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
-      "published": "2026-12-12T12:11:14+00:00",
-      "source": "Ars Technica",
-      "source_id": "ars-technica",
-      "category": "tech-architecture"
-    },
-    {
-      "title": "International Police Take Down Chaos Ransomware, Arrest 4",
-      "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
-      "published": "2026-12-11T21:13:30+00:00",
-      "source": "Dark Reading",
-      "source_id": "dark-reading",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
-      "published": "2026-12-11T18:26:41+00:00",
-      "source": "Dark Reading",
-      "source_id": "dark-reading",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
-      "url": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
-      "published": "2026-12-11T18:24:17+00:00",
-      "source": "Dark Reading",
-      "source_id": "dark-reading",
-      "category": "cybersecurity"
-    },
-    {
       "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
       "url": "https://blog.cloudflare.com/pq-your-domain/",
       "published": "2026-12-11T15:59:41+00:00",
       "source": "Cloudflare",
       "source_id": "cloudflare",
       "category": "tech-architecture"
-    },
-    {
-      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
-      "url": "https://blog.cloudflare.com/open-sourcing-infire/",
-      "published": "2026-12-11T14:00:00+00:00",
-      "source": "Cloudflare",
-      "source_id": "cloudflare",
-      "category": "tech-architecture"
-    },
-    {
-      "title": "Stealing Cryptocurrency Using Look-Alike Addresses",
-      "url": "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html",
-      "published": "2026-12-11T12:04:04+00:00",
-      "source": "Schneier on Security",
-      "source_id": "schneier",
-      "category": "cybersecurity"
     },
     {
       "title": "DOM Invader v3",
@@ -194,14 +234,6 @@
       "category": "ai"
     },
     {
-      "title": "The Open Data Behind Nemotron Models",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "published": "2026-12-10T19:15:09+00:00",
-      "source": "Hugging Face",
-      "source_id": "hugging-face",
-      "category": "ai"
-    },
-    {
       "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
       "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
       "published": "2026-12-10T17:00:35+00:00",
@@ -210,28 +242,12 @@
       "category": "ai"
     },
     {
-      "title": "Character.ai Wants to Sell Its Personal Data",
-      "url": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
-      "published": "2026-12-10T12:03:43+00:00",
-      "source": "Schneier on Security",
-      "source_id": "schneier",
-      "category": "cybersecurity"
-    },
-    {
       "title": "Unpatched critical vulnerabilities in orjson",
       "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
       "published": "2026-12-10T12:00:00+00:00",
       "source": "Trail of Bits",
       "source_id": "trail-of-bits",
       "category": "offensive-security"
-    },
-    {
-      "title": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
-      "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/",
-      "published": "2026-12-10T08:00:00+00:00",
-      "source": "WIRED Security",
-      "source_id": "wired",
-      "category": "cybersecurity"
     },
     {
       "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
@@ -272,22 +288,6 @@
       "source": "Trail of Bits",
       "source_id": "trail-of-bits",
       "category": "offensive-security"
-    },
-    {
-      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
-      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
-      "published": "2026-12-07T23:05:46+00:00",
-      "source": "NVIDIA",
-      "source_id": "nvidia",
-      "category": "ai"
-    },
-    {
-      "title": "What AWS Beta Customers Found: Complicated Permissions and Attack Paths in Plain Sight",
-      "url": "https://specterops.io/blog/2026/12/07/aws-attack-paths-in-practice/",
-      "published": "2026-12-07T13:00:00+00:00",
-      "source": "SpecterOps",
-      "source_id": "specterops",
-      "category": "offensive-security"
     }
   ],
   "sources": [
@@ -295,79 +295,79 @@
       "id": "ars-technica",
       "name": "Ars Technica",
       "status": "ok",
-      "last_success": "2026-12-14T14:32:20.207420+00:00"
+      "last_success": "2026-12-15T14:10:33.282751+00:00"
     },
     {
       "id": "bleepingcomputer",
       "name": "BleepingComputer",
       "status": "ok",
-      "last_success": "2026-12-14T14:32:20.207420+00:00"
+      "last_success": "2026-12-15T14:10:33.282751+00:00"
     },
     {
       "id": "cloudflare",
       "name": "Cloudflare",
       "status": "ok",
-      "last_success": "2026-12-14T14:32:20.207420+00:00"
+      "last_success": "2026-12-15T14:10:33.282751+00:00"
     },
     {
       "id": "dark-reading",
       "name": "Dark Reading",
       "status": "ok",
-      "last_success": "2026-12-14T14:32:20.207420+00:00"
+      "last_success": "2026-12-15T14:10:33.282751+00:00"
     },
     {
       "id": "hugging-face",
       "name": "Hugging Face",
       "status": "ok",
-      "last_success": "2026-12-14T14:32:20.207420+00:00"
+      "last_success": "2026-12-15T14:10:33.282751+00:00"
     },
     {
       "id": "microsoft-research",
       "name": "Microsoft Research",
       "status": "ok",
-      "last_success": "2026-12-14T14:32:20.207420+00:00"
+      "last_success": "2026-12-15T14:10:33.282751+00:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
-      "last_success": "2026-12-14T14:32:20.207420+00:00"
+      "last_success": "2026-12-15T14:10:33.282751+00:00"
     },
     {
       "id": "portswigger",
       "name": "PortSwigger Research",
       "status": "ok",
-      "last_success": "2026-12-14T14:32:20.207420+00:00"
+      "last_success": "2026-12-15T14:10:33.282751+00:00"
     },
     {
       "id": "schneier",
       "name": "Schneier on Security",
       "status": "ok",
-      "last_success": "2026-12-14T14:32:20.207420+00:00"
+      "last_success": "2026-12-15T14:10:33.282751+00:00"
     },
     {
       "id": "simon-willison",
       "name": "Simon Willison",
       "status": "ok",
-      "last_success": "2026-12-14T14:32:20.207420+00:00"
+      "last_success": "2026-12-15T14:10:33.282751+00:00"
     },
     {
       "id": "specterops",
       "name": "SpecterOps",
       "status": "ok",
-      "last_success": "2026-12-14T14:32:20.207420+00:00"
+      "last_success": "2026-12-15T14:10:33.282751+00:00"
     },
     {
       "id": "trail-of-bits",
       "name": "Trail of Bits",
       "status": "ok",
-      "last_success": "2026-12-14T14:32:20.207420+00:00"
+      "last_success": "2026-12-15T14:10:33.282751+00:00"
     },
     {
       "id": "wired",
       "name": "WIRED Security",
       "status": "ok",
-      "last_success": "2026-12-14T14:32:20.207420+00:00"
+      "last_success": "2026-12-15T14:10:33.282751+00:00"
     }
   ]
 }
