@@ -1,44 +1,100 @@
 {
-  "updated": "2026-12-18T13:01:40.398297+00:00",
+  "updated": "2026-12-18T22:12:51.803804+00:00",
   "items": [
+    {
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "published": "2026-12-18T21:59:31+00:00",
+      "source": "Ars Technica",
+      "source_id": "ars-technica",
+      "category": "tech-architecture"
+    },
+    {
+      "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+      "published": "2026-12-18T21:36:22+00:00",
+      "source": "Dark Reading",
+      "source_id": "dark-reading",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "published": "2026-12-18T21:31:00+00:00",
+      "source": "Simon Willison",
+      "source_id": "simon-willison",
+      "category": "ai"
+    },
+    {
+      "title": "FreshBooks takes accounting platform offline after security threat",
+      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "published": "2026-12-18T21:11:31+00:00",
+      "source": "BleepingComputer",
+      "source_id": "bleepingcomputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+      "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+      "published": "2026-12-18T21:06:44+00:00",
+      "source": "Ars Technica",
+      "source_id": "ars-technica",
+      "category": "tech-architecture"
+    },
+    {
+      "title": "State Department takes systems offline amid cybersecurity investigation",
+      "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+      "published": "2026-12-18T20:48:59+00:00",
+      "source": "Ars Technica",
+      "source_id": "ars-technica",
+      "category": "tech-architecture"
+    },
+    {
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "published": "2026-12-18T20:12:09+00:00",
+      "source": "BleepingComputer",
+      "source_id": "bleepingcomputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Side-channel attack could leak 1Password vault data to any site",
+      "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "published": "2026-12-18T19:54:51+00:00",
+      "source": "BleepingComputer",
+      "source_id": "bleepingcomputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+      "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+      "published": "2026-12-18T18:38:26+00:00",
+      "source": "Dark Reading",
+      "source_id": "dark-reading",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Observing BGP during an RPKI outage",
+      "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+      "published": "2026-12-18T16:45:08+00:00",
+      "source": "Cloudflare",
+      "source_id": "cloudflare",
+      "category": "tech-architecture"
+    },
+    {
+      "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
+      "url": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
+      "published": "2026-12-18T15:00:00+00:00",
+      "source": "Dark Reading",
+      "source_id": "dark-reading",
+      "category": "cybersecurity"
+    },
     {
       "title": "AI Used to Recover Shredded Documents",
       "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
       "published": "2026-12-18T12:01:55+00:00",
       "source": "Schneier on Security",
       "source_id": "schneier",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
-      "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
-      "published": "2026-12-18T12:00:01+00:00",
-      "source": "Ars Technica",
-      "source_id": "ars-technica",
-      "category": "tech-architecture"
-    },
-    {
-      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
-      "published": "2026-12-18T11:24:48+00:00",
-      "source": "BleepingComputer",
-      "source_id": "bleepingcomputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-      "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-      "published": "2026-12-18T10:20:40+00:00",
-      "source": "BleepingComputer",
-      "source_id": "bleepingcomputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-      "published": "2026-12-18T09:16:32+00:00",
-      "source": "BleepingComputer",
-      "source_id": "bleepingcomputer",
       "category": "cybersecurity"
     },
     {
@@ -66,44 +122,12 @@
       "category": "ai"
     },
     {
-      "title": "Quoting Gilad Edelman",
-      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
-      "published": "2026-12-18T00:27:27+00:00",
-      "source": "Simon Willison",
-      "source_id": "simon-willison",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "published": "2026-12-18T00:00:00+00:00",
+      "source": "Hugging Face",
+      "source_id": "hugging-face",
       "category": "ai"
-    },
-    {
-      "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
-      "published": "2026-12-17T22:35:32+00:00",
-      "source": "Dark Reading",
-      "source_id": "dark-reading",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-      "published": "2026-12-17T21:45:45+00:00",
-      "source": "Ars Technica",
-      "source_id": "ars-technica",
-      "category": "tech-architecture"
-    },
-    {
-      "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
-      "url": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
-      "published": "2026-12-17T21:30:07+00:00",
-      "source": "Dark Reading",
-      "source_id": "dark-reading",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Celebrate the holidays with this nanoscale Christmas tree",
-      "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
-      "published": "2026-12-17T20:51:14+00:00",
-      "source": "Ars Technica",
-      "source_id": "ars-technica",
-      "category": "tech-architecture"
     },
     {
       "title": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
@@ -117,14 +141,6 @@
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
       "published": "2026-12-17T19:24:18+00:00",
-      "source": "Hugging Face",
-      "source_id": "hugging-face",
-      "category": "ai"
-    },
-    {
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "published": "2026-12-17T17:52:43+00:00",
       "source": "Hugging Face",
       "source_id": "hugging-face",
       "category": "ai"
@@ -170,14 +186,6 @@
       "category": "cybersecurity"
     },
     {
-      "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
-      "published": "2026-12-17T06:00:00+00:00",
-      "source": "Dark Reading",
-      "source_id": "dark-reading",
-      "category": "cybersecurity"
-    },
-    {
       "title": "10 Years, 10 Voices: Checkymander on a Decade of BloodHound",
       "url": "https://specterops.io/blog/2026/12/16/10-years-10-voices-checkymander-on-a-decade-of-bloodhound/",
       "published": "2026-12-16T17:00:00+00:00",
@@ -196,14 +204,6 @@
     {
       "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
       "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
-      "published": "2026-12-16T14:00:00+00:00",
-      "source": "Cloudflare",
-      "source_id": "cloudflare",
-      "category": "tech-architecture"
-    },
-    {
-      "title": "So much crawling goes to waste. We looked at how to make it smarter.",
-      "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
       "published": "2026-12-16T14:00:00+00:00",
       "source": "Cloudflare",
       "source_id": "cloudflare",
@@ -295,79 +295,79 @@
       "id": "ars-technica",
       "name": "Ars Technica",
       "status": "ok",
-      "last_success": "2026-12-18T13:01:40.398297+00:00"
+      "last_success": "2026-12-18T22:12:51.803804+00:00"
     },
     {
       "id": "bleepingcomputer",
       "name": "BleepingComputer",
       "status": "ok",
-      "last_success": "2026-12-18T13:01:40.398297+00:00"
+      "last_success": "2026-12-18T22:12:51.803804+00:00"
     },
     {
       "id": "cloudflare",
       "name": "Cloudflare",
       "status": "ok",
-      "last_success": "2026-12-18T13:01:40.398297+00:00"
+      "last_success": "2026-12-18T22:12:51.803804+00:00"
     },
     {
       "id": "dark-reading",
       "name": "Dark Reading",
       "status": "ok",
-      "last_success": "2026-12-18T13:01:40.398297+00:00"
+      "last_success": "2026-12-18T22:12:51.803804+00:00"
     },
     {
       "id": "hugging-face",
       "name": "Hugging Face",
       "status": "ok",
-      "last_success": "2026-12-18T13:01:40.398297+00:00"
+      "last_success": "2026-12-18T22:12:51.803804+00:00"
     },
     {
       "id": "microsoft-research",
       "name": "Microsoft Research",
       "status": "ok",
-      "last_success": "2026-12-18T13:01:40.398297+00:00"
+      "last_success": "2026-12-18T22:12:51.803804+00:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
-      "last_success": "2026-12-18T13:01:40.398297+00:00"
+      "last_success": "2026-12-18T22:12:51.803804+00:00"
     },
     {
       "id": "portswigger",
       "name": "PortSwigger Research",
       "status": "ok",
-      "last_success": "2026-12-18T13:01:40.398297+00:00"
+      "last_success": "2026-12-18T22:12:51.803804+00:00"
     },
     {
       "id": "schneier",
       "name": "Schneier on Security",
       "status": "ok",
-      "last_success": "2026-12-18T13:01:40.398297+00:00"
+      "last_success": "2026-12-18T22:12:51.803804+00:00"
     },
     {
       "id": "simon-willison",
       "name": "Simon Willison",
       "status": "ok",
-      "last_success": "2026-12-18T13:01:40.398297+00:00"
+      "last_success": "2026-12-18T22:12:51.803804+00:00"
     },
     {
       "id": "specterops",
       "name": "SpecterOps",
       "status": "ok",
-      "last_success": "2026-12-18T13:01:40.398297+00:00"
+      "last_success": "2026-12-18T22:12:51.803804+00:00"
     },
     {
       "id": "trail-of-bits",
       "name": "Trail of Bits",
       "status": "ok",
-      "last_success": "2026-12-18T13:01:40.398297+00:00"
+      "last_success": "2026-12-18T22:12:51.803804+00:00"
     },
     {
       "id": "wired",
       "name": "WIRED Security",
       "status": "ok",
-      "last_success": "2026-12-18T13:01:40.398297+00:00"
+      "last_success": "2026-12-18T22:12:51.803804+00:00"
     }
   ]
 }
