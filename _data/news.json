@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-19T21:29:45.656167+00:00",
+  "updated": "2026-12-20T05:19:35.832033+00:00",
   "items": [
+    {
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "published": "2026-12-19T23:56:01+00:00",
+      "source": "Simon Willison",
+      "source_id": "simon-willison",
+      "category": "ai"
+    },
+    {
+      "title": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "published": "2026-12-19T21:53:24+00:00",
+      "source": "Simon Willison",
+      "source_id": "simon-willison",
+      "category": "ai"
+    },
+    {
+      "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+      "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+      "published": "2026-12-19T21:46:30+00:00",
+      "source": "Ars Technica",
+      "source_id": "ars-technica",
+      "category": "tech-architecture"
+    },
     {
       "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
       "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
@@ -42,14 +66,6 @@
       "category": "tech-architecture"
     },
     {
-      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
-      "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-      "published": "2026-12-18T22:55:08+00:00",
-      "source": "Ars Technica",
-      "source_id": "ars-technica",
-      "category": "tech-architecture"
-    },
-    {
       "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
       "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
       "published": "2026-12-18T22:41:27+00:00",
@@ -69,22 +85,6 @@
       "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
       "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
       "published": "2026-12-18T21:31:00+00:00",
-      "source": "Simon Willison",
-      "source_id": "simon-willison",
-      "category": "ai"
-    },
-    {
-      "title": "datasette-import-from-url 0.1a1",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
-      "published": "2026-12-18T19:58:31+00:00",
-      "source": "Simon Willison",
-      "source_id": "simon-willison",
-      "category": "ai"
-    },
-    {
-      "title": "datasette-open-data-search 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
-      "published": "2026-12-18T19:54:46+00:00",
       "source": "Simon Willison",
       "source_id": "simon-willison",
       "category": "ai"
@@ -295,79 +295,79 @@
       "id": "ars-technica",
       "name": "Ars Technica",
       "status": "ok",
-      "last_success": "2026-12-19T21:29:45.656167+00:00"
+      "last_success": "2026-12-20T05:19:35.832033+00:00"
     },
     {
       "id": "bleepingcomputer",
       "name": "BleepingComputer",
       "status": "ok",
-      "last_success": "2026-12-19T21:29:45.656167+00:00"
+      "last_success": "2026-12-20T05:19:35.832033+00:00"
     },
     {
       "id": "cloudflare",
       "name": "Cloudflare",
       "status": "ok",
-      "last_success": "2026-12-19T21:29:45.656167+00:00"
+      "last_success": "2026-12-20T05:19:35.832033+00:00"
     },
     {
       "id": "dark-reading",
       "name": "Dark Reading",
       "status": "ok",
-      "last_success": "2026-12-19T21:29:45.656167+00:00"
+      "last_success": "2026-12-20T05:19:35.832033+00:00"
     },
     {
       "id": "hugging-face",
       "name": "Hugging Face",
       "status": "ok",
-      "last_success": "2026-12-19T21:29:45.656167+00:00"
+      "last_success": "2026-12-20T05:19:35.832033+00:00"
     },
     {
       "id": "microsoft-research",
       "name": "Microsoft Research",
       "status": "ok",
-      "last_success": "2026-12-19T21:29:45.656167+00:00"
+      "last_success": "2026-12-20T05:19:35.832033+00:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
-      "last_success": "2026-12-19T21:29:45.656167+00:00"
+      "last_success": "2026-12-20T05:19:35.832033+00:00"
     },
     {
       "id": "portswigger",
       "name": "PortSwigger Research",
       "status": "ok",
-      "last_success": "2026-12-19T21:29:45.656167+00:00"
+      "last_success": "2026-12-20T05:19:35.832033+00:00"
     },
     {
       "id": "schneier",
       "name": "Schneier on Security",
       "status": "ok",
-      "last_success": "2026-12-19T21:29:45.656167+00:00"
+      "last_success": "2026-12-20T05:19:35.832033+00:00"
     },
     {
       "id": "simon-willison",
       "name": "Simon Willison",
       "status": "ok",
-      "last_success": "2026-12-19T21:29:45.656167+00:00"
+      "last_success": "2026-12-20T05:19:35.832033+00:00"
     },
     {
       "id": "specterops",
       "name": "SpecterOps",
       "status": "ok",
-      "last_success": "2026-12-19T21:29:45.656167+00:00"
+      "last_success": "2026-12-20T05:19:35.832033+00:00"
     },
     {
       "id": "trail-of-bits",
       "name": "Trail of Bits",
       "status": "ok",
-      "last_success": "2026-12-19T21:29:45.656167+00:00"
+      "last_success": "2026-12-20T05:19:35.832033+00:00"
     },
     {
       "id": "wired",
       "name": "WIRED Security",
       "status": "ok",
-      "last_success": "2026-12-19T21:29:45.656167+00:00"
+      "last_success": "2026-12-20T05:19:35.832033+00:00"
     }
   ]
 }
