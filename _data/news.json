@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-20T21:46:48.111666+00:00",
+  "updated": "2026-12-21T05:54:59.996553+00:00",
   "items": [
+    {
+      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "published": "2026-12-21T03:53:54+00:00",
+      "source": "BleepingComputer",
+      "source_id": "bleepingcomputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "The Web Component (Datasette Advent Day 20)",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "published": "2026-12-20T22:50:17+00:00",
+      "source": "Simon Willison",
+      "source_id": "simon-willison",
+      "category": "ai"
+    },
     {
       "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
       "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
@@ -50,14 +66,6 @@
       "category": "cybersecurity"
     },
     {
-      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-      "published": "2026-12-19T15:17:34+00:00",
-      "source": "BleepingComputer",
-      "source_id": "bleepingcomputer",
-      "category": "cybersecurity"
-    },
-    {
       "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
       "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
       "published": "2026-12-19T13:00:00+00:00",
@@ -80,14 +88,6 @@
       "source": "Dark Reading",
       "source_id": "dark-reading",
       "category": "cybersecurity"
-    },
-    {
-      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
-      "published": "2026-12-18T21:31:00+00:00",
-      "source": "Simon Willison",
-      "source_id": "simon-willison",
-      "category": "ai"
     },
     {
       "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
@@ -295,79 +295,79 @@
       "id": "ars-technica",
       "name": "Ars Technica",
       "status": "ok",
-      "last_success": "2026-12-20T21:46:48.111666+00:00"
+      "last_success": "2026-12-21T05:54:59.996553+00:00"
     },
     {
       "id": "bleepingcomputer",
       "name": "BleepingComputer",
       "status": "ok",
-      "last_success": "2026-12-20T21:46:48.111666+00:00"
+      "last_success": "2026-12-21T05:54:59.996553+00:00"
     },
     {
       "id": "cloudflare",
       "name": "Cloudflare",
       "status": "ok",
-      "last_success": "2026-12-20T21:46:48.111666+00:00"
+      "last_success": "2026-12-21T05:54:59.996553+00:00"
     },
     {
       "id": "dark-reading",
       "name": "Dark Reading",
       "status": "ok",
-      "last_success": "2026-12-20T21:46:48.111666+00:00"
+      "last_success": "2026-12-21T05:54:59.996553+00:00"
     },
     {
       "id": "hugging-face",
       "name": "Hugging Face",
       "status": "ok",
-      "last_success": "2026-12-20T21:46:48.111666+00:00"
+      "last_success": "2026-12-21T05:54:59.996553+00:00"
     },
     {
       "id": "microsoft-research",
       "name": "Microsoft Research",
       "status": "ok",
-      "last_success": "2026-12-20T21:46:48.111666+00:00"
+      "last_success": "2026-12-21T05:54:59.996553+00:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
-      "last_success": "2026-12-20T21:46:48.111666+00:00"
+      "last_success": "2026-12-21T05:54:59.996553+00:00"
     },
     {
       "id": "portswigger",
       "name": "PortSwigger Research",
       "status": "ok",
-      "last_success": "2026-12-20T21:46:48.111666+00:00"
+      "last_success": "2026-12-21T05:54:59.996553+00:00"
     },
     {
       "id": "schneier",
       "name": "Schneier on Security",
       "status": "ok",
-      "last_success": "2026-12-20T21:46:48.111666+00:00"
+      "last_success": "2026-12-21T05:54:59.996553+00:00"
     },
     {
       "id": "simon-willison",
       "name": "Simon Willison",
       "status": "ok",
-      "last_success": "2026-12-20T21:46:48.111666+00:00"
+      "last_success": "2026-12-21T05:54:59.996553+00:00"
     },
     {
       "id": "specterops",
       "name": "SpecterOps",
       "status": "ok",
-      "last_success": "2026-12-20T21:46:48.111666+00:00"
+      "last_success": "2026-12-21T05:54:59.996553+00:00"
     },
     {
       "id": "trail-of-bits",
       "name": "Trail of Bits",
       "status": "ok",
-      "last_success": "2026-12-20T21:46:48.111666+00:00"
+      "last_success": "2026-12-21T05:54:59.996553+00:00"
     },
     {
       "id": "wired",
       "name": "WIRED Security",
       "status": "ok",
-      "last_success": "2026-12-20T21:46:48.111666+00:00"
+      "last_success": "2026-12-21T05:54:59.996553+00:00"
     }
   ]
 }
