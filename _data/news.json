@@ -1,12 +1,76 @@
 {
-  "updated": "2026-12-23T14:03:08.518869+00:00",
+  "updated": "2026-12-23T23:15:36.528009+00:00",
   "items": [
     {
-      "title": "Game marketplace itch.io discloses data breach affecting early users",
-      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-      "published": "2026-12-23T13:54:39+00:00",
+      "title": "In Memoriam: Clint Eastwood",
+      "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+      "published": "2026-12-23T23:10:59+00:00",
+      "source": "Ars Technica",
+      "source_id": "ars-technica",
+      "category": "tech-architecture"
+    },
+    {
+      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+      "published": "2026-12-23T21:00:50+00:00",
+      "source": "Ars Technica",
+      "source_id": "ars-technica",
+      "category": "tech-architecture"
+    },
+    {
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "published": "2026-12-23T20:56:29+00:00",
       "source": "BleepingComputer",
       "source_id": "bleepingcomputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Australian agencies pause online services over holidays to thwart hackers",
+      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "published": "2026-12-23T20:19:22+00:00",
+      "source": "BleepingComputer",
+      "source_id": "bleepingcomputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "published": "2026-12-23T20:11:04+00:00",
+      "source": "Cloudflare",
+      "source_id": "cloudflare",
+      "category": "tech-architecture"
+    },
+    {
+      "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+      "published": "2026-12-23T20:00:16+00:00",
+      "source": "Dark Reading",
+      "source_id": "dark-reading",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "One of the most intricate planetary missions ever stung by its own complexity",
+      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+      "published": "2026-12-23T19:00:10+00:00",
+      "source": "Ars Technica",
+      "source_id": "ars-technica",
+      "category": "tech-architecture"
+    },
+    {
+      "title": "W3C resets all account passwords after hackers breach its systems",
+      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "published": "2026-12-23T18:33:14+00:00",
+      "source": "BleepingComputer",
+      "source_id": "bleepingcomputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+      "url": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+      "published": "2026-12-23T17:05:31+00:00",
+      "source": "Dark Reading",
+      "source_id": "dark-reading",
       "category": "cybersecurity"
     },
     {
@@ -16,22 +80,6 @@
       "source": "Schneier on Security",
       "source_id": "schneier",
       "category": "cybersecurity"
-    },
-    {
-      "title": "Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit",
-      "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/",
-      "published": "2026-12-23T12:00:55+00:00",
-      "source": "Ars Technica",
-      "source_id": "ars-technica",
-      "category": "tech-architecture"
-    },
-    {
-      "title": "Ars Technica's top video games of 2026",
-      "url": "https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/",
-      "published": "2026-12-23T12:00:48+00:00",
-      "source": "Ars Technica",
-      "source_id": "ars-technica",
-      "category": "tech-architecture"
     },
     {
       "title": "It’s 10 p.m. Do you know what your crypto is doing?",
@@ -50,28 +98,12 @@
       "category": "cybersecurity"
     },
     {
-      "title": "Financial services giant Voya discloses data breach affecting advisors",
-      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-      "published": "2026-12-23T10:40:05+00:00",
-      "source": "BleepingComputer",
-      "source_id": "bleepingcomputer",
-      "category": "cybersecurity"
-    },
-    {
       "title": "Quoting Boris Cherny",
       "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
       "published": "2026-12-23T10:29:47+00:00",
       "source": "Simon Willison",
       "source_id": "simon-willison",
       "category": "ai"
-    },
-    {
-      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-      "published": "2026-12-23T09:34:17+00:00",
-      "source": "BleepingComputer",
-      "source_id": "bleepingcomputer",
-      "category": "cybersecurity"
     },
     {
       "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
@@ -98,25 +130,9 @@
       "category": "ai"
     },
     {
-      "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-      "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-      "published": "2026-12-22T23:14:44+00:00",
-      "source": "Ars Technica",
-      "source_id": "ars-technica",
-      "category": "tech-architecture"
-    },
-    {
       "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
       "published": "2026-12-22T22:27:55+00:00",
-      "source": "Dark Reading",
-      "source_id": "dark-reading",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Identity Security 2027: Four Predictions and Recommendations",
-      "url": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
-      "published": "2026-12-22T21:30:16+00:00",
       "source": "Dark Reading",
       "source_id": "dark-reading",
       "category": "cybersecurity"
@@ -128,14 +144,6 @@
       "source": "Cloudflare",
       "source_id": "cloudflare",
       "category": "tech-architecture"
-    },
-    {
-      "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
-      "url": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
-      "published": "2026-12-22T19:22:06+00:00",
-      "source": "Dark Reading",
-      "source_id": "dark-reading",
-      "category": "cybersecurity"
     },
     {
       "title": "How we built UDP flood protection for Cloudflare Realtime",
@@ -152,14 +160,6 @@
       "source": "WIRED Security",
       "source_id": "wired",
       "category": "cybersecurity"
-    },
-    {
-      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
-      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
-      "published": "2026-12-22T17:10:18+00:00",
-      "source": "Cloudflare",
-      "source_id": "cloudflare",
-      "category": "tech-architecture"
     },
     {
       "title": "XSS golfing with AI",
@@ -295,79 +295,79 @@
       "id": "ars-technica",
       "name": "Ars Technica",
       "status": "ok",
-      "last_success": "2026-12-23T14:03:08.518869+00:00"
+      "last_success": "2026-12-23T23:15:36.528009+00:00"
     },
     {
       "id": "bleepingcomputer",
       "name": "BleepingComputer",
       "status": "ok",
-      "last_success": "2026-12-23T14:03:08.518869+00:00"
+      "last_success": "2026-12-23T23:15:36.528009+00:00"
     },
     {
       "id": "cloudflare",
       "name": "Cloudflare",
       "status": "ok",
-      "last_success": "2026-12-23T14:03:08.518869+00:00"
+      "last_success": "2026-12-23T23:15:36.528009+00:00"
     },
     {
       "id": "dark-reading",
       "name": "Dark Reading",
       "status": "ok",
-      "last_success": "2026-12-23T14:03:08.518869+00:00"
+      "last_success": "2026-12-23T23:15:36.528009+00:00"
     },
     {
       "id": "hugging-face",
       "name": "Hugging Face",
       "status": "ok",
-      "last_success": "2026-12-23T14:03:08.518869+00:00"
+      "last_success": "2026-12-23T23:15:36.528009+00:00"
     },
     {
       "id": "microsoft-research",
       "name": "Microsoft Research",
       "status": "ok",
-      "last_success": "2026-12-23T14:03:08.518869+00:00"
+      "last_success": "2026-12-23T23:15:36.528009+00:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
-      "last_success": "2026-12-23T14:03:08.518869+00:00"
+      "last_success": "2026-12-23T23:15:36.528009+00:00"
     },
     {
       "id": "portswigger",
       "name": "PortSwigger Research",
       "status": "ok",
-      "last_success": "2026-12-23T14:03:08.518869+00:00"
+      "last_success": "2026-12-23T23:15:36.528009+00:00"
     },
     {
       "id": "schneier",
       "name": "Schneier on Security",
       "status": "ok",
-      "last_success": "2026-12-23T14:03:08.518869+00:00"
+      "last_success": "2026-12-23T23:15:36.528009+00:00"
     },
     {
       "id": "simon-willison",
       "name": "Simon Willison",
       "status": "ok",
-      "last_success": "2026-12-23T14:03:08.518869+00:00"
+      "last_success": "2026-12-23T23:15:36.528009+00:00"
     },
     {
       "id": "specterops",
       "name": "SpecterOps",
       "status": "ok",
-      "last_success": "2026-12-23T14:03:08.518869+00:00"
+      "last_success": "2026-12-23T23:15:36.528009+00:00"
     },
     {
       "id": "trail-of-bits",
       "name": "Trail of Bits",
       "status": "ok",
-      "last_success": "2026-12-23T14:03:08.518869+00:00"
+      "last_success": "2026-12-23T23:15:36.528009+00:00"
     },
     {
       "id": "wired",
       "name": "WIRED Security",
       "status": "ok",
-      "last_success": "2026-12-23T14:03:08.518869+00:00"
+      "last_success": "2026-12-23T23:15:36.528009+00:00"
     }
   ]
 }
