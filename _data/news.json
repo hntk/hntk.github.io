@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-22T23:19:37.276100+00:00",
+  "updated": "2026-12-23T06:16:51.566279+00:00",
   "items": [
+    {
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "published": "2026-12-22T23:58:27+00:00",
+      "source": "Simon Willison",
+      "source_id": "simon-willison",
+      "category": "ai"
+    },
+    {
+      "title": "datasette-export-database 0.3a3",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "published": "2026-12-22T23:57:20+00:00",
+      "source": "Simon Willison",
+      "source_id": "simon-willison",
+      "category": "ai"
+    },
+    {
+      "title": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "published": "2026-12-22T23:53:09+00:00",
+      "source": "Simon Willison",
+      "source_id": "simon-willison",
+      "category": "ai"
+    },
     {
       "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
       "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
@@ -114,36 +138,12 @@
       "category": "offensive-security"
     },
     {
-      "title": "Quoting Artificial Analysis",
-      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
-      "published": "2026-12-21T23:59:32+00:00",
-      "source": "Simon Willison",
-      "source_id": "simon-willison",
-      "category": "ai"
-    },
-    {
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "published": "2026-12-21T23:47:39+00:00",
-      "source": "Simon Willison",
-      "source_id": "simon-willison",
-      "category": "ai"
-    },
-    {
       "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
       "url": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
       "published": "2026-12-21T23:18:38+00:00",
       "source": "Dark Reading",
       "source_id": "dark-reading",
       "category": "cybersecurity"
-    },
-    {
-      "title": "Datasette Files (Datasette Advent Day 21)",
-      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
-      "published": "2026-12-21T20:27:51+00:00",
-      "source": "Simon Willison",
-      "source_id": "simon-willison",
-      "category": "ai"
     },
     {
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -295,79 +295,79 @@
       "id": "ars-technica",
       "name": "Ars Technica",
       "status": "ok",
-      "last_success": "2026-12-22T23:19:37.276100+00:00"
+      "last_success": "2026-12-23T06:16:51.566279+00:00"
     },
     {
       "id": "bleepingcomputer",
       "name": "BleepingComputer",
       "status": "ok",
-      "last_success": "2026-12-22T23:19:37.276100+00:00"
+      "last_success": "2026-12-23T06:16:51.566279+00:00"
     },
     {
       "id": "cloudflare",
       "name": "Cloudflare",
       "status": "ok",
-      "last_success": "2026-12-22T23:19:37.276100+00:00"
+      "last_success": "2026-12-23T06:16:51.566279+00:00"
     },
     {
       "id": "dark-reading",
       "name": "Dark Reading",
       "status": "ok",
-      "last_success": "2026-12-22T23:19:37.276100+00:00"
+      "last_success": "2026-12-23T06:16:51.566279+00:00"
     },
     {
       "id": "hugging-face",
       "name": "Hugging Face",
       "status": "ok",
-      "last_success": "2026-12-22T23:19:37.276100+00:00"
+      "last_success": "2026-12-23T06:16:51.566279+00:00"
     },
     {
       "id": "microsoft-research",
       "name": "Microsoft Research",
       "status": "ok",
-      "last_success": "2026-12-22T23:19:37.276100+00:00"
+      "last_success": "2026-12-23T06:16:51.566279+00:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
-      "last_success": "2026-12-22T23:19:37.276100+00:00"
+      "last_success": "2026-12-23T06:16:51.566279+00:00"
     },
     {
       "id": "portswigger",
       "name": "PortSwigger Research",
       "status": "ok",
-      "last_success": "2026-12-22T23:19:37.276100+00:00"
+      "last_success": "2026-12-23T06:16:51.566279+00:00"
     },
     {
       "id": "schneier",
       "name": "Schneier on Security",
       "status": "ok",
-      "last_success": "2026-12-22T23:19:37.276100+00:00"
+      "last_success": "2026-12-23T06:16:51.566279+00:00"
     },
     {
       "id": "simon-willison",
       "name": "Simon Willison",
       "status": "ok",
-      "last_success": "2026-12-22T23:19:37.276100+00:00"
+      "last_success": "2026-12-23T06:16:51.566279+00:00"
     },
     {
       "id": "specterops",
       "name": "SpecterOps",
       "status": "ok",
-      "last_success": "2026-12-22T23:19:37.276100+00:00"
+      "last_success": "2026-12-23T06:16:51.566279+00:00"
     },
     {
       "id": "trail-of-bits",
       "name": "Trail of Bits",
       "status": "ok",
-      "last_success": "2026-12-22T23:19:37.276100+00:00"
+      "last_success": "2026-12-23T06:16:51.566279+00:00"
     },
     {
       "id": "wired",
       "name": "WIRED Security",
       "status": "ok",
-      "last_success": "2026-12-22T23:19:37.276100+00:00"
+      "last_success": "2026-12-23T06:16:51.566279+00:00"
     }
   ]
 }
