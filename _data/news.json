@@ -1,6 +1,78 @@
 {
-  "updated": "2026-12-24T06:24:55.232010+00:00",
+  "updated": "2026-12-24T18:57:50.936973+00:00",
   "items": [
+    {
+      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+      "published": "2026-12-24T18:44:38+00:00",
+      "source": "Ars Technica",
+      "source_id": "ars-technica",
+      "category": "tech-architecture"
+    },
+    {
+      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+      "published": "2026-12-24T15:00:23+00:00",
+      "source": "Ars Technica",
+      "source_id": "ars-technica",
+      "category": "tech-architecture"
+    },
+    {
+      "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+      "url": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+      "published": "2026-12-24T14:30:00+00:00",
+      "source": "Dark Reading",
+      "source_id": "dark-reading",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "published": "2026-12-24T14:00:43+00:00",
+      "source": "BleepingComputer",
+      "source_id": "bleepingcomputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+      "url": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+      "published": "2026-12-24T14:00:33+00:00",
+      "source": "Dark Reading",
+      "source_id": "dark-reading",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "published": "2026-12-24T13:02:50+00:00",
+      "source": "BleepingComputer",
+      "source_id": "bleepingcomputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+      "published": "2026-12-24T13:00:41+00:00",
+      "source": "Ars Technica",
+      "source_id": "ars-technica",
+      "category": "tech-architecture"
+    },
+    {
+      "title": "Anthropic’s 222 Cryptography Research Results",
+      "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+      "published": "2026-12-24T12:07:46+00:00",
+      "source": "Schneier on Security",
+      "source_id": "schneier",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "published": "2026-12-24T10:50:25+00:00",
+      "source": "BleepingComputer",
+      "source_id": "bleepingcomputer",
+      "category": "cybersecurity"
+    },
     {
       "title": "Datasette Edit (Datasette Advent Day 23)",
       "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
@@ -10,35 +82,11 @@
       "category": "ai"
     },
     {
-      "title": "In Memoriam: Clint Eastwood",
-      "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
-      "published": "2026-12-23T23:10:59+00:00",
-      "source": "Ars Technica",
-      "source_id": "ars-technica",
-      "category": "tech-architecture"
-    },
-    {
-      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-      "published": "2026-12-23T21:00:50+00:00",
-      "source": "Ars Technica",
-      "source_id": "ars-technica",
-      "category": "tech-architecture"
-    },
-    {
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-      "published": "2026-12-23T20:56:29+00:00",
-      "source": "BleepingComputer",
-      "source_id": "bleepingcomputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Australian agencies pause online services over holidays to thwart hackers",
-      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-      "published": "2026-12-23T20:19:22+00:00",
-      "source": "BleepingComputer",
-      "source_id": "bleepingcomputer",
+      "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
+      "url": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+      "published": "2026-12-23T22:51:14+00:00",
+      "source": "Dark Reading",
+      "source_id": "dark-reading",
       "category": "cybersecurity"
     },
     {
@@ -48,38 +96,6 @@
       "source": "Cloudflare",
       "source_id": "cloudflare",
       "category": "tech-architecture"
-    },
-    {
-      "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
-      "published": "2026-12-23T20:00:16+00:00",
-      "source": "Dark Reading",
-      "source_id": "dark-reading",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "One of the most intricate planetary missions ever stung by its own complexity",
-      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
-      "published": "2026-12-23T19:00:10+00:00",
-      "source": "Ars Technica",
-      "source_id": "ars-technica",
-      "category": "tech-architecture"
-    },
-    {
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-      "published": "2026-12-23T18:33:14+00:00",
-      "source": "BleepingComputer",
-      "source_id": "bleepingcomputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
-      "url": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
-      "published": "2026-12-23T17:05:31+00:00",
-      "source": "Dark Reading",
-      "source_id": "dark-reading",
-      "category": "cybersecurity"
     },
     {
       "title": "Anthropic’s Offer to Fund Biology Research",
@@ -128,14 +144,6 @@
       "source": "Simon Willison",
       "source_id": "simon-willison",
       "category": "ai"
-    },
-    {
-      "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
-      "published": "2026-12-22T22:27:55+00:00",
-      "source": "Dark Reading",
-      "source_id": "dark-reading",
-      "category": "cybersecurity"
     },
     {
       "title": "Introducing Autonomous WAF: The attack is in the pattern",
@@ -197,14 +205,6 @@
       "title": "Meta Spies on Muse Conversations",
       "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
       "published": "2026-12-21T12:02:10+00:00",
-      "source": "Schneier on Security",
-      "source_id": "schneier",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "AI Used to Recover Shredded Documents",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
-      "published": "2026-12-18T12:01:55+00:00",
       "source": "Schneier on Security",
       "source_id": "schneier",
       "category": "cybersecurity"
@@ -295,79 +295,79 @@
       "id": "ars-technica",
       "name": "Ars Technica",
       "status": "ok",
-      "last_success": "2026-12-24T06:24:55.232010+00:00"
+      "last_success": "2026-12-24T18:57:50.936973+00:00"
     },
     {
       "id": "bleepingcomputer",
       "name": "BleepingComputer",
       "status": "ok",
-      "last_success": "2026-12-24T06:24:55.232010+00:00"
+      "last_success": "2026-12-24T18:57:50.936973+00:00"
     },
     {
       "id": "cloudflare",
       "name": "Cloudflare",
       "status": "ok",
-      "last_success": "2026-12-24T06:24:55.232010+00:00"
+      "last_success": "2026-12-24T18:57:50.936973+00:00"
     },
     {
       "id": "dark-reading",
       "name": "Dark Reading",
       "status": "ok",
-      "last_success": "2026-12-24T06:24:55.232010+00:00"
+      "last_success": "2026-12-24T18:57:50.936973+00:00"
     },
     {
       "id": "hugging-face",
       "name": "Hugging Face",
       "status": "ok",
-      "last_success": "2026-12-24T06:24:55.232010+00:00"
+      "last_success": "2026-12-24T18:57:50.936973+00:00"
     },
     {
       "id": "microsoft-research",
       "name": "Microsoft Research",
       "status": "ok",
-      "last_success": "2026-12-24T06:24:55.232010+00:00"
+      "last_success": "2026-12-24T18:57:50.936973+00:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
-      "last_success": "2026-12-24T06:24:55.232010+00:00"
+      "last_success": "2026-12-24T18:57:50.936973+00:00"
     },
     {
       "id": "portswigger",
       "name": "PortSwigger Research",
       "status": "ok",
-      "last_success": "2026-12-24T06:24:55.232010+00:00"
+      "last_success": "2026-12-24T18:57:50.936973+00:00"
     },
     {
       "id": "schneier",
       "name": "Schneier on Security",
       "status": "ok",
-      "last_success": "2026-12-24T06:24:55.232010+00:00"
+      "last_success": "2026-12-24T18:57:50.936973+00:00"
     },
     {
       "id": "simon-willison",
       "name": "Simon Willison",
       "status": "ok",
-      "last_success": "2026-12-24T06:24:55.232010+00:00"
+      "last_success": "2026-12-24T18:57:50.936973+00:00"
     },
     {
       "id": "specterops",
       "name": "SpecterOps",
       "status": "ok",
-      "last_success": "2026-12-24T06:24:55.232010+00:00"
+      "last_success": "2026-12-24T18:57:50.936973+00:00"
     },
     {
       "id": "trail-of-bits",
       "name": "Trail of Bits",
       "status": "ok",
-      "last_success": "2026-12-24T06:24:55.232010+00:00"
+      "last_success": "2026-12-24T18:57:50.936973+00:00"
     },
     {
       "id": "wired",
       "name": "WIRED Security",
       "status": "ok",
-      "last_success": "2026-12-24T06:24:55.232010+00:00"
+      "last_success": "2026-12-24T18:57:50.936973+00:00"
     }
   ]
 }
