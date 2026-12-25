@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-24T18:57:50.936973+00:00",
+  "updated": "2026-12-25T06:29:32.690570+00:00",
   "items": [
+    {
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "published": "2026-12-24T22:58:15+00:00",
+      "source": "Simon Willison",
+      "source_id": "simon-willison",
+      "category": "ai"
+    },
+    {
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "published": "2026-12-24T20:35:45+00:00",
+      "source": "BleepingComputer",
+      "source_id": "bleepingcomputer",
+      "category": "cybersecurity"
+    },
     {
       "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
       "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
@@ -66,14 +82,6 @@
       "category": "cybersecurity"
     },
     {
-      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-      "published": "2026-12-24T10:50:25+00:00",
-      "source": "BleepingComputer",
-      "source_id": "bleepingcomputer",
-      "category": "cybersecurity"
-    },
-    {
       "title": "Datasette Edit (Datasette Advent Day 23)",
       "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
       "published": "2026-12-23T23:55:15+00:00",
@@ -106,7 +114,7 @@
       "category": "cybersecurity"
     },
     {
-      "title": "It’s 10 p.m. Do you know what your crypto is doing?",
+      "title": "Build a cryptographic inventory with Cryptogrep",
       "url": "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/",
       "published": "2026-12-23T12:00:00+00:00",
       "source": "Trail of Bits",
@@ -136,14 +144,6 @@
       "source": "WIRED Security",
       "source_id": "wired",
       "category": "cybersecurity"
-    },
-    {
-      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
-      "published": "2026-12-22T23:58:27+00:00",
-      "source": "Simon Willison",
-      "source_id": "simon-willison",
-      "category": "ai"
     },
     {
       "title": "Introducing Autonomous WAF: The attack is in the pattern",
@@ -295,79 +295,79 @@
       "id": "ars-technica",
       "name": "Ars Technica",
       "status": "ok",
-      "last_success": "2026-12-24T18:57:50.936973+00:00"
+      "last_success": "2026-12-25T06:29:32.690570+00:00"
     },
     {
       "id": "bleepingcomputer",
       "name": "BleepingComputer",
       "status": "ok",
-      "last_success": "2026-12-24T18:57:50.936973+00:00"
+      "last_success": "2026-12-25T06:29:32.690570+00:00"
     },
     {
       "id": "cloudflare",
       "name": "Cloudflare",
       "status": "ok",
-      "last_success": "2026-12-24T18:57:50.936973+00:00"
+      "last_success": "2026-12-25T06:29:32.690570+00:00"
     },
     {
       "id": "dark-reading",
       "name": "Dark Reading",
       "status": "ok",
-      "last_success": "2026-12-24T18:57:50.936973+00:00"
+      "last_success": "2026-12-25T06:29:32.690570+00:00"
     },
     {
       "id": "hugging-face",
       "name": "Hugging Face",
       "status": "ok",
-      "last_success": "2026-12-24T18:57:50.936973+00:00"
+      "last_success": "2026-12-25T06:29:32.690570+00:00"
     },
     {
       "id": "microsoft-research",
       "name": "Microsoft Research",
       "status": "ok",
-      "last_success": "2026-12-24T18:57:50.936973+00:00"
+      "last_success": "2026-12-25T06:29:32.690570+00:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
-      "last_success": "2026-12-24T18:57:50.936973+00:00"
+      "last_success": "2026-12-25T06:29:32.690570+00:00"
     },
     {
       "id": "portswigger",
       "name": "PortSwigger Research",
       "status": "ok",
-      "last_success": "2026-12-24T18:57:50.936973+00:00"
+      "last_success": "2026-12-25T06:29:32.690570+00:00"
     },
     {
       "id": "schneier",
       "name": "Schneier on Security",
       "status": "ok",
-      "last_success": "2026-12-24T18:57:50.936973+00:00"
+      "last_success": "2026-12-25T06:29:32.690570+00:00"
     },
     {
       "id": "simon-willison",
       "name": "Simon Willison",
       "status": "ok",
-      "last_success": "2026-12-24T18:57:50.936973+00:00"
+      "last_success": "2026-12-25T06:29:32.690570+00:00"
     },
     {
       "id": "specterops",
       "name": "SpecterOps",
       "status": "ok",
-      "last_success": "2026-12-24T18:57:50.936973+00:00"
+      "last_success": "2026-12-25T06:29:32.690570+00:00"
     },
     {
       "id": "trail-of-bits",
       "name": "Trail of Bits",
       "status": "ok",
-      "last_success": "2026-12-24T18:57:50.936973+00:00"
+      "last_success": "2026-12-25T06:29:32.690570+00:00"
     },
     {
       "id": "wired",
       "name": "WIRED Security",
       "status": "ok",
-      "last_success": "2026-12-24T18:57:50.936973+00:00"
+      "last_success": "2026-12-25T06:29:32.690570+00:00"
     }
   ]
 }
