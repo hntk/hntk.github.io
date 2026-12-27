@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-27T13:39:35.482870+00:00",
+  "updated": "2026-12-27T22:28:58.884061+00:00",
   "items": [
+    {
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "published": "2026-12-27T16:40:59+00:00",
+      "source": "BleepingComputer",
+      "source_id": "bleepingcomputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "published": "2026-12-27T15:37:46+00:00",
+      "source": "BleepingComputer",
+      "source_id": "bleepingcomputer",
+      "category": "cybersecurity"
+    },
     {
       "title": "Publishing Git repos with a static site generator",
       "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
@@ -37,22 +53,6 @@
       "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
       "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
       "published": "2026-12-26T16:49:38+00:00",
-      "source": "BleepingComputer",
-      "source_id": "bleepingcomputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-      "published": "2026-12-26T15:32:34+00:00",
-      "source": "BleepingComputer",
-      "source_id": "bleepingcomputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-      "published": "2026-12-26T14:31:40+00:00",
       "source": "BleepingComputer",
       "source_id": "bleepingcomputer",
       "category": "cybersecurity"
@@ -295,79 +295,79 @@
       "id": "ars-technica",
       "name": "Ars Technica",
       "status": "ok",
-      "last_success": "2026-12-27T13:39:35.482870+00:00"
+      "last_success": "2026-12-27T22:28:58.884061+00:00"
     },
     {
       "id": "bleepingcomputer",
       "name": "BleepingComputer",
       "status": "ok",
-      "last_success": "2026-12-27T13:39:35.482870+00:00"
+      "last_success": "2026-12-27T22:28:58.884061+00:00"
     },
     {
       "id": "cloudflare",
       "name": "Cloudflare",
       "status": "ok",
-      "last_success": "2026-12-27T13:39:35.482870+00:00"
+      "last_success": "2026-12-27T22:28:58.884061+00:00"
     },
     {
       "id": "dark-reading",
       "name": "Dark Reading",
       "status": "ok",
-      "last_success": "2026-12-27T13:39:35.482870+00:00"
+      "last_success": "2026-12-27T22:28:58.884061+00:00"
     },
     {
       "id": "hugging-face",
       "name": "Hugging Face",
       "status": "ok",
-      "last_success": "2026-12-27T13:39:35.482870+00:00"
+      "last_success": "2026-12-27T22:28:58.884061+00:00"
     },
     {
       "id": "microsoft-research",
       "name": "Microsoft Research",
       "status": "ok",
-      "last_success": "2026-12-27T13:39:35.482870+00:00"
+      "last_success": "2026-12-27T22:28:58.884061+00:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
-      "last_success": "2026-12-27T13:39:35.482870+00:00"
+      "last_success": "2026-12-27T22:28:58.884061+00:00"
     },
     {
       "id": "portswigger",
       "name": "PortSwigger Research",
       "status": "ok",
-      "last_success": "2026-12-27T13:39:35.482870+00:00"
+      "last_success": "2026-12-27T22:28:58.884061+00:00"
     },
     {
       "id": "schneier",
       "name": "Schneier on Security",
       "status": "ok",
-      "last_success": "2026-12-27T13:39:35.482870+00:00"
+      "last_success": "2026-12-27T22:28:58.884061+00:00"
     },
     {
       "id": "simon-willison",
       "name": "Simon Willison",
       "status": "ok",
-      "last_success": "2026-12-27T13:39:35.482870+00:00"
+      "last_success": "2026-12-27T22:28:58.884061+00:00"
     },
     {
       "id": "specterops",
       "name": "SpecterOps",
       "status": "ok",
-      "last_success": "2026-12-27T13:39:35.482870+00:00"
+      "last_success": "2026-12-27T22:28:58.884061+00:00"
     },
     {
       "id": "trail-of-bits",
       "name": "Trail of Bits",
       "status": "ok",
-      "last_success": "2026-12-27T13:39:35.482870+00:00"
+      "last_success": "2026-12-27T22:28:58.884061+00:00"
     },
     {
       "id": "wired",
       "name": "WIRED Security",
       "status": "ok",
-      "last_success": "2026-12-27T13:39:35.482870+00:00"
+      "last_success": "2026-12-27T22:28:58.884061+00:00"
     }
   ]
 }
