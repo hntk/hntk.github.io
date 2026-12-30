@@ -1,6 +1,70 @@
 {
-  "updated": "2026-12-30T06:51:36.199851+00:00",
+  "updated": "2026-12-30T19:44:10.399149+00:00",
   "items": [
+    {
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "published": "2026-12-30T16:31:42+00:00",
+      "source": "BleepingComputer",
+      "source_id": "bleepingcomputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "published": "2026-12-30T15:26:18+00:00",
+      "source": "BleepingComputer",
+      "source_id": "bleepingcomputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
+      "url": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
+      "published": "2026-12-30T14:00:00+00:00",
+      "source": "Dark Reading",
+      "source_id": "dark-reading",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "published": "2026-12-30T13:58:29+00:00",
+      "source": "BleepingComputer",
+      "source_id": "bleepingcomputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+      "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+      "published": "2026-12-30T13:00:27+00:00",
+      "source": "Ars Technica",
+      "source_id": "ars-technica",
+      "category": "tech-architecture"
+    },
+    {
+      "title": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "published": "2026-12-30T12:44:22+00:00",
+      "source": "Simon Willison",
+      "source_id": "simon-willison",
+      "category": "ai"
+    },
+    {
+      "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+      "published": "2026-12-30T12:00:04+00:00",
+      "source": "Ars Technica",
+      "source_id": "ars-technica",
+      "category": "tech-architecture"
+    },
+    {
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "published": "2026-12-30T11:00:00+00:00",
+      "source": "WIRED Security",
+      "source_id": "wired",
+      "category": "cybersecurity"
+    },
     {
       "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
       "url": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
@@ -34,68 +98,12 @@
       "category": "tech-architecture"
     },
     {
-      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-      "published": "2026-12-29T20:36:45+00:00",
-      "source": "BleepingComputer",
-      "source_id": "bleepingcomputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Datasette video advent calendar retrospective",
-      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
-      "published": "2026-12-29T20:24:35+00:00",
-      "source": "Simon Willison",
-      "source_id": "simon-willison",
-      "category": "ai"
-    },
-    {
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-      "published": "2026-12-29T19:17:32+00:00",
-      "source": "BleepingComputer",
-      "source_id": "bleepingcomputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
-      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
-      "published": "2026-12-29T18:10:01+00:00",
-      "source": "Ars Technica",
-      "source_id": "ars-technica",
-      "category": "tech-architecture"
-    },
-    {
-      "title": "Wyoming declares state of emergency after flood of cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-      "published": "2026-12-29T16:32:43+00:00",
-      "source": "BleepingComputer",
-      "source_id": "bleepingcomputer",
-      "category": "cybersecurity"
-    },
-    {
       "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
       "url": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
       "published": "2026-12-29T14:30:00+00:00",
       "source": "Dark Reading",
       "source_id": "dark-reading",
       "category": "cybersecurity"
-    },
-    {
-      "title": "Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention",
-      "url": "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention",
-      "published": "2026-12-29T14:00:00+00:00",
-      "source": "Dark Reading",
-      "source_id": "dark-reading",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
-      "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
-      "published": "2026-12-29T13:00:18+00:00",
-      "source": "Ars Technica",
-      "source_id": "ars-technica",
-      "category": "tech-architecture"
     },
     {
       "title": "On the AI Cryptography “Crisis”",
@@ -127,14 +135,6 @@
       "published": "2026-12-28T12:03:41+00:00",
       "source": "Schneier on Security",
       "source_id": "schneier",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "The Most Dangerous People on the Internet in 2026",
-      "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
-      "published": "2026-12-28T10:00:00+00:00",
-      "source": "WIRED Security",
-      "source_id": "wired",
       "category": "cybersecurity"
     },
     {
@@ -295,79 +295,79 @@
       "id": "ars-technica",
       "name": "Ars Technica",
       "status": "ok",
-      "last_success": "2026-12-30T06:51:36.199851+00:00"
+      "last_success": "2026-12-30T19:44:10.399149+00:00"
     },
     {
       "id": "bleepingcomputer",
       "name": "BleepingComputer",
       "status": "ok",
-      "last_success": "2026-12-30T06:51:36.199851+00:00"
+      "last_success": "2026-12-30T19:44:10.399149+00:00"
     },
     {
       "id": "cloudflare",
       "name": "Cloudflare",
       "status": "ok",
-      "last_success": "2026-12-30T06:51:36.199851+00:00"
+      "last_success": "2026-12-30T19:44:10.399149+00:00"
     },
     {
       "id": "dark-reading",
       "name": "Dark Reading",
       "status": "ok",
-      "last_success": "2026-12-30T06:51:36.199851+00:00"
+      "last_success": "2026-12-30T19:44:10.399149+00:00"
     },
     {
       "id": "hugging-face",
       "name": "Hugging Face",
       "status": "ok",
-      "last_success": "2026-12-30T06:51:36.199851+00:00"
+      "last_success": "2026-12-30T19:44:10.399149+00:00"
     },
     {
       "id": "microsoft-research",
       "name": "Microsoft Research",
       "status": "ok",
-      "last_success": "2026-12-30T06:51:36.199851+00:00"
+      "last_success": "2026-12-30T19:44:10.399149+00:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
-      "last_success": "2026-12-30T06:51:36.199851+00:00"
+      "last_success": "2026-12-30T19:44:10.399149+00:00"
     },
     {
       "id": "portswigger",
       "name": "PortSwigger Research",
       "status": "ok",
-      "last_success": "2026-12-30T06:51:36.199851+00:00"
+      "last_success": "2026-12-30T19:44:10.399149+00:00"
     },
     {
       "id": "schneier",
       "name": "Schneier on Security",
       "status": "ok",
-      "last_success": "2026-12-30T06:51:36.199851+00:00"
+      "last_success": "2026-12-30T19:44:10.399149+00:00"
     },
     {
       "id": "simon-willison",
       "name": "Simon Willison",
       "status": "ok",
-      "last_success": "2026-12-30T06:51:36.199851+00:00"
+      "last_success": "2026-12-30T19:44:10.399149+00:00"
     },
     {
       "id": "specterops",
       "name": "SpecterOps",
       "status": "ok",
-      "last_success": "2026-12-30T06:51:36.199851+00:00"
+      "last_success": "2026-12-30T19:44:10.399149+00:00"
     },
     {
       "id": "trail-of-bits",
       "name": "Trail of Bits",
       "status": "ok",
-      "last_success": "2026-12-30T06:51:36.199851+00:00"
+      "last_success": "2026-12-30T19:44:10.399149+00:00"
     },
     {
       "id": "wired",
       "name": "WIRED Security",
       "status": "ok",
-      "last_success": "2026-12-30T06:51:36.199851+00:00"
+      "last_success": "2026-12-30T19:44:10.399149+00:00"
     }
   ]
 }
