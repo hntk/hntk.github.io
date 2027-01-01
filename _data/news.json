@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-31T19:59:23.633105+00:00",
+  "updated": "2027-01-01T07:16:38.236970+00:00",
   "items": [
+    {
+      "title": "Quoting Ben Collins",
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "published": "2027-01-01T01:39:12+00:00",
+      "source": "Simon Willison",
+      "source_id": "simon-willison",
+      "category": "ai"
+    },
+    {
+      "title": "unkernel",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "published": "2026-12-31T23:47:39+00:00",
+      "source": "Simon Willison",
+      "source_id": "simon-willison",
+      "category": "ai"
+    },
+    {
+      "title": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "published": "2026-12-31T23:33:36+00:00",
+      "source": "Simon Willison",
+      "source_id": "simon-willison",
+      "category": "ai"
+    },
+    {
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "published": "2026-12-31T20:56:54+00:00",
+      "source": "BleepingComputer",
+      "source_id": "bleepingcomputer",
+      "category": "cybersecurity"
+    },
     {
       "title": "Dutch Court Bans Meta Smart Glasses",
       "url": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html",
@@ -21,14 +53,6 @@
       "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
       "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
       "published": "2026-12-31T15:49:47+00:00",
-      "source": "BleepingComputer",
-      "source_id": "bleepingcomputer",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Zoho confirms data breach after hackers compromise employee accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
-      "published": "2026-12-31T14:45:30+00:00",
       "source": "BleepingComputer",
       "source_id": "bleepingcomputer",
       "category": "cybersecurity"
@@ -90,36 +114,12 @@
       "category": "cybersecurity"
     },
     {
-      "title": "Quoting Helen Toner",
-      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
-      "published": "2026-12-30T12:44:22+00:00",
-      "source": "Simon Willison",
-      "source_id": "simon-willison",
-      "category": "ai"
-    },
-    {
       "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
       "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
       "published": "2026-12-30T11:00:00+00:00",
       "source": "WIRED Security",
       "source_id": "wired",
       "category": "cybersecurity"
-    },
-    {
-      "title": "Jarvis",
-      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
-      "published": "2026-12-30T01:28:11+00:00",
-      "source": "Simon Willison",
-      "source_id": "simon-willison",
-      "category": "ai"
-    },
-    {
-      "title": "Quoting Amos Wenger",
-      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
-      "published": "2026-12-30T01:19:23+00:00",
-      "source": "Simon Willison",
-      "source_id": "simon-willison",
-      "category": "ai"
     },
     {
       "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
@@ -295,79 +295,79 @@
       "id": "ars-technica",
       "name": "Ars Technica",
       "status": "ok",
-      "last_success": "2026-12-31T19:59:23.633105+00:00"
+      "last_success": "2027-01-01T07:16:38.236970+00:00"
     },
     {
       "id": "bleepingcomputer",
       "name": "BleepingComputer",
       "status": "ok",
-      "last_success": "2026-12-31T19:59:23.633105+00:00"
+      "last_success": "2027-01-01T07:16:38.236970+00:00"
     },
     {
       "id": "cloudflare",
       "name": "Cloudflare",
       "status": "ok",
-      "last_success": "2026-12-31T19:59:23.633105+00:00"
+      "last_success": "2027-01-01T07:16:38.236970+00:00"
     },
     {
       "id": "dark-reading",
       "name": "Dark Reading",
       "status": "ok",
-      "last_success": "2026-12-31T19:59:23.633105+00:00"
+      "last_success": "2027-01-01T07:16:38.236970+00:00"
     },
     {
       "id": "hugging-face",
       "name": "Hugging Face",
       "status": "ok",
-      "last_success": "2026-12-31T19:59:23.633105+00:00"
+      "last_success": "2027-01-01T07:16:38.236970+00:00"
     },
     {
       "id": "microsoft-research",
       "name": "Microsoft Research",
       "status": "ok",
-      "last_success": "2026-12-31T19:59:23.633105+00:00"
+      "last_success": "2027-01-01T07:16:38.236970+00:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
-      "last_success": "2026-12-31T19:59:23.633105+00:00"
+      "last_success": "2027-01-01T07:16:38.236970+00:00"
     },
     {
       "id": "portswigger",
       "name": "PortSwigger Research",
       "status": "ok",
-      "last_success": "2026-12-31T19:59:23.633105+00:00"
+      "last_success": "2027-01-01T07:16:38.236970+00:00"
     },
     {
       "id": "schneier",
       "name": "Schneier on Security",
       "status": "ok",
-      "last_success": "2026-12-31T19:59:23.633105+00:00"
+      "last_success": "2027-01-01T07:16:38.236970+00:00"
     },
     {
       "id": "simon-willison",
       "name": "Simon Willison",
       "status": "ok",
-      "last_success": "2026-12-31T19:59:23.633105+00:00"
+      "last_success": "2027-01-01T07:16:38.236970+00:00"
     },
     {
       "id": "specterops",
       "name": "SpecterOps",
       "status": "ok",
-      "last_success": "2026-12-31T19:59:23.633105+00:00"
+      "last_success": "2027-01-01T07:16:38.236970+00:00"
     },
     {
       "id": "trail-of-bits",
       "name": "Trail of Bits",
       "status": "ok",
-      "last_success": "2026-12-31T19:59:23.633105+00:00"
+      "last_success": "2027-01-01T07:16:38.236970+00:00"
     },
     {
       "id": "wired",
       "name": "WIRED Security",
       "status": "ok",
-      "last_success": "2026-12-31T19:59:23.633105+00:00"
+      "last_success": "2027-01-01T07:16:38.236970+00:00"
     }
   ]
 }
