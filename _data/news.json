@@ -1,6 +1,14 @@
 {
-  "updated": "2027-01-01T20:05:31.999110+00:00",
+  "updated": "2027-01-02T06:48:34.441679+00:00",
   "items": [
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "published": "2027-01-01T23:58:18+00:00",
+      "source": "Simon Willison",
+      "source_id": "simon-willison",
+      "category": "ai"
+    },
     {
       "title": "Exotic quantum vortexes can be modeled with soap bubbles",
       "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
@@ -45,14 +53,6 @@
       "title": "unkernel",
       "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
       "published": "2026-12-31T23:47:39+00:00",
-      "source": "Simon Willison",
-      "source_id": "simon-willison",
-      "category": "ai"
-    },
-    {
-      "title": "Grok 5 and River-1-Base",
-      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-      "published": "2026-12-31T23:33:36+00:00",
       "source": "Simon Willison",
       "source_id": "simon-willison",
       "category": "ai"
@@ -295,79 +295,79 @@
       "id": "ars-technica",
       "name": "Ars Technica",
       "status": "ok",
-      "last_success": "2027-01-01T20:05:31.999110+00:00"
+      "last_success": "2027-01-02T06:48:34.441679+00:00"
     },
     {
       "id": "bleepingcomputer",
       "name": "BleepingComputer",
       "status": "ok",
-      "last_success": "2027-01-01T20:05:31.999110+00:00"
+      "last_success": "2027-01-02T06:48:34.441679+00:00"
     },
     {
       "id": "cloudflare",
       "name": "Cloudflare",
       "status": "ok",
-      "last_success": "2027-01-01T20:05:31.999110+00:00"
+      "last_success": "2027-01-02T06:48:34.441679+00:00"
     },
     {
       "id": "dark-reading",
       "name": "Dark Reading",
       "status": "ok",
-      "last_success": "2027-01-01T20:05:31.999110+00:00"
+      "last_success": "2027-01-02T06:48:34.441679+00:00"
     },
     {
       "id": "hugging-face",
       "name": "Hugging Face",
       "status": "ok",
-      "last_success": "2027-01-01T20:05:31.999110+00:00"
+      "last_success": "2027-01-02T06:48:34.441679+00:00"
     },
     {
       "id": "microsoft-research",
       "name": "Microsoft Research",
       "status": "ok",
-      "last_success": "2027-01-01T20:05:31.999110+00:00"
+      "last_success": "2027-01-02T06:48:34.441679+00:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
-      "last_success": "2027-01-01T20:05:31.999110+00:00"
+      "last_success": "2027-01-02T06:48:34.441679+00:00"
     },
     {
       "id": "portswigger",
       "name": "PortSwigger Research",
       "status": "ok",
-      "last_success": "2027-01-01T20:05:31.999110+00:00"
+      "last_success": "2027-01-02T06:48:34.441679+00:00"
     },
     {
       "id": "schneier",
       "name": "Schneier on Security",
       "status": "ok",
-      "last_success": "2027-01-01T20:05:31.999110+00:00"
+      "last_success": "2027-01-02T06:48:34.441679+00:00"
     },
     {
       "id": "simon-willison",
       "name": "Simon Willison",
       "status": "ok",
-      "last_success": "2027-01-01T20:05:31.999110+00:00"
+      "last_success": "2027-01-02T06:48:34.441679+00:00"
     },
     {
       "id": "specterops",
       "name": "SpecterOps",
       "status": "ok",
-      "last_success": "2027-01-01T20:05:31.999110+00:00"
+      "last_success": "2027-01-02T06:48:34.441679+00:00"
     },
     {
       "id": "trail-of-bits",
       "name": "Trail of Bits",
       "status": "ok",
-      "last_success": "2027-01-01T20:05:31.999110+00:00"
+      "last_success": "2027-01-02T06:48:34.441679+00:00"
     },
     {
       "id": "wired",
       "name": "WIRED Security",
       "status": "ok",
-      "last_success": "2027-01-01T20:05:31.999110+00:00"
+      "last_success": "2027-01-02T06:48:34.441679+00:00"
     }
   ]
 }
