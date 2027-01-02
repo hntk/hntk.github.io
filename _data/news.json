@@ -1,6 +1,38 @@
 {
-  "updated": "2027-01-02T06:48:34.441679+00:00",
+  "updated": "2027-01-02T18:35:10.522024+00:00",
   "items": [
+    {
+      "title": "Roblox warns of malicious games that can hack players' Windows PCs",
+      "url": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+      "published": "2027-01-02T16:04:44+00:00",
+      "source": "BleepingComputer",
+      "source_id": "bleepingcomputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "I Was on Lex Fridman’s Podcast",
+      "url": "https://www.schneier.com/blog/archives/2027/01/i-was-on-lex-fridmans-podcast.html",
+      "published": "2027-01-02T15:56:14+00:00",
+      "source": "Schneier on Security",
+      "source_id": "schneier",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "The biggest cybersecurity and cyberattack stories of 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+      "published": "2027-01-02T15:11:21+00:00",
+      "source": "BleepingComputer",
+      "source_id": "bleepingcomputer",
+      "category": "cybersecurity"
+    },
+    {
+      "title": "No more trivial problems",
+      "url": "https://simonwillison.net/2027/Jan/2/trivial/",
+      "published": "2027-01-02T09:01:52+00:00",
+      "source": "Simon Willison",
+      "source_id": "simon-willison",
+      "category": "ai"
+    },
     {
       "title": "2026 in LLMs: The year of tools in a loop",
       "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
@@ -50,35 +82,11 @@
       "category": "ai"
     },
     {
-      "title": "unkernel",
-      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
-      "published": "2026-12-31T23:47:39+00:00",
-      "source": "Simon Willison",
-      "source_id": "simon-willison",
-      "category": "ai"
-    },
-    {
-      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
-      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
-      "published": "2026-12-31T20:56:54+00:00",
-      "source": "BleepingComputer",
-      "source_id": "bleepingcomputer",
-      "category": "cybersecurity"
-    },
-    {
       "title": "Dutch Court Bans Meta Smart Glasses",
       "url": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html",
       "published": "2026-12-31T17:03:09+00:00",
       "source": "Schneier on Security",
       "source_id": "schneier",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
-      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
-      "published": "2026-12-31T16:14:11+00:00",
-      "source": "BleepingComputer",
-      "source_id": "bleepingcomputer",
       "category": "cybersecurity"
     },
     {
@@ -143,14 +151,6 @@
       "published": "2026-12-29T10:00:00+00:00",
       "source": "WIRED Security",
       "source_id": "wired",
-      "category": "cybersecurity"
-    },
-    {
-      "title": "Backdoor in Debian Linux",
-      "url": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
-      "published": "2026-12-28T12:03:41+00:00",
-      "source": "Schneier on Security",
-      "source_id": "schneier",
       "category": "cybersecurity"
     },
     {
@@ -295,79 +295,79 @@
       "id": "ars-technica",
       "name": "Ars Technica",
       "status": "ok",
-      "last_success": "2027-01-02T06:48:34.441679+00:00"
+      "last_success": "2027-01-02T18:35:10.522024+00:00"
     },
     {
       "id": "bleepingcomputer",
       "name": "BleepingComputer",
       "status": "ok",
-      "last_success": "2027-01-02T06:48:34.441679+00:00"
+      "last_success": "2027-01-02T18:35:10.522024+00:00"
     },
     {
       "id": "cloudflare",
       "name": "Cloudflare",
       "status": "ok",
-      "last_success": "2027-01-02T06:48:34.441679+00:00"
+      "last_success": "2027-01-02T18:35:10.522024+00:00"
     },
     {
       "id": "dark-reading",
       "name": "Dark Reading",
       "status": "ok",
-      "last_success": "2027-01-02T06:48:34.441679+00:00"
+      "last_success": "2027-01-02T18:35:10.522024+00:00"
     },
     {
       "id": "hugging-face",
       "name": "Hugging Face",
       "status": "ok",
-      "last_success": "2027-01-02T06:48:34.441679+00:00"
+      "last_success": "2027-01-02T18:35:10.522024+00:00"
     },
     {
       "id": "microsoft-research",
       "name": "Microsoft Research",
       "status": "ok",
-      "last_success": "2027-01-02T06:48:34.441679+00:00"
+      "last_success": "2027-01-02T18:35:10.522024+00:00"
     },
     {
       "id": "nvidia",
       "name": "NVIDIA",
       "status": "ok",
-      "last_success": "2027-01-02T06:48:34.441679+00:00"
+      "last_success": "2027-01-02T18:35:10.522024+00:00"
     },
     {
       "id": "portswigger",
       "name": "PortSwigger Research",
       "status": "ok",
-      "last_success": "2027-01-02T06:48:34.441679+00:00"
+      "last_success": "2027-01-02T18:35:10.522024+00:00"
     },
     {
       "id": "schneier",
       "name": "Schneier on Security",
       "status": "ok",
-      "last_success": "2027-01-02T06:48:34.441679+00:00"
+      "last_success": "2027-01-02T18:35:10.522024+00:00"
     },
     {
       "id": "simon-willison",
       "name": "Simon Willison",
       "status": "ok",
-      "last_success": "2027-01-02T06:48:34.441679+00:00"
+      "last_success": "2027-01-02T18:35:10.522024+00:00"
     },
     {
       "id": "specterops",
       "name": "SpecterOps",
       "status": "ok",
-      "last_success": "2027-01-02T06:48:34.441679+00:00"
+      "last_success": "2027-01-02T18:35:10.522024+00:00"
     },
     {
       "id": "trail-of-bits",
       "name": "Trail of Bits",
       "status": "ok",
-      "last_success": "2027-01-02T06:48:34.441679+00:00"
+      "last_success": "2027-01-02T18:35:10.522024+00:00"
     },
     {
       "id": "wired",
       "name": "WIRED Security",
       "status": "ok",
-      "last_success": "2027-01-02T06:48:34.441679+00:00"
+      "last_success": "2027-01-02T18:35:10.522024+00:00"
     }
   ]
 }
